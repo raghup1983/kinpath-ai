@@ -7,6 +7,7 @@ from fastapi.responses import JSONResponse, FileResponse
 from fastapi.staticfiles import StaticFiles
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 from starlette.concurrency import run_in_threadpool
+from genai import DemoRAG, QUESTIONS
 from app import lifespan as engine_lifespan, assessment, scenarios, scenario, detailed_report
 
 ROOT=Path(__file__).resolve().parent
@@ -16,11 +17,12 @@ async def lifespan(app):
     password=os.environ.get('DEMO_PASSWORD','')
     if not user or ':' in user or len(password)<16:
         raise RuntimeError('Set DEMO_USER and a DEMO_PASSWORD of at least 16 characters.')
+    app.state.rag=DemoRAG()
     app.state.demo_credentials=f'{user}:{password}'.encode('utf-8')
     async with engine_lifespan(app):
         yield
 
-app=FastAPI(title='Kinpath — Hosted Fictional Demo',version='1.2.0-demo',lifespan=lifespan,docs_url=None,redoc_url=None,openapi_url=None)
+app=FastAPI(title='Kinpath — Hosted Fictional Demo',version='1.3.0-demo',lifespan=lifespan,docs_url=None,redoc_url=None,openapi_url=None)
 hosts=['localhost','127.0.0.1','testserver']
 for h in (os.environ.get('RENDER_EXTERNAL_HOSTNAME',''),os.environ.get('DEMO_HOST','')):
     if h: hosts.append(h)
@@ -61,6 +63,24 @@ async def report(scenario_id:str,request:Request):
         if chunk: raise HTTPException(400,'Only bundled scenarios are supported; do not submit personal data.')
     fixture=scenario(scenario_id,request)
     return await run_in_threadpool(detailed_report,request.app.state.engine,fixture)
+@app.get('/api/v1/ai-questions')
+def ai_questions():
+    return [{'id':k,'text':v} for k,v in QUESTIONS.items()]
+@app.post('/api/v1/ai-mediation/{scenario_id}/{question_id}')
+async def ai_mediation(scenario_id:str,question_id:str,request:Request):
+    origin=request.headers.get('origin')
+    if origin and origin not in {f'https://{request.headers.get("host")}',f'http://{request.headers.get("host")}'}:
+        raise HTTPException(403,'Cross-origin request not supported')
+    if request.url.query or question_id not in QUESTIONS:
+        raise HTTPException(400,'Select a bundled fictional question only.')
+    async for chunk in request.stream():
+        if chunk: raise HTTPException(400,'No personal or free-text submissions are accepted.')
+    fixture=scenario(scenario_id,request)
+    engine=request.app.state.engine
+    def generate():
+        report=detailed_report(engine,fixture)
+        return request.app.state.rag.ask(scenario_id,question_id,report,engine.index)
+    return await run_in_threadpool(generate)
 @app.get('/')
 def home(): return FileResponse(ROOT/'cloud_web/index.html')
 app.mount('/static',StaticFiles(directory=ROOT/'cloud_web'),name='static')
