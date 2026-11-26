@@ -1,0 +1,255 @@
+{
+  "counselee": {
+    "consent": true
+  },
+  "teen": {
+    "answers": [
+      {
+        "id": "t_weather",
+        "option_index": 0
+      },
+      {
+        "id": "t_table",
+        "option_index": 0
+      },
+      {
+        "id": "t_bestat",
+        "option_index": 0
+      },
+      {
+        "id": "t_worry",
+        "option_index": 2
+      },
+      {
+        "id": "t_tenyears",
+        "option_index": 1
+      },
+      {
+        "id": "t_success",
+        "option_index": 0
+      },
+      {
+        "id": "t_whodecides",
+        "option_index": 1
+      },
+      {
+        "id": "t_risk",
+        "option_index": 0
+      },
+      {
+        "id": "t_unsaid",
+        "option_index": 2
+      },
+      {
+        "id": "t_parentview__mother",
+        "option_index": 0
+      },
+      {
+        "id": "t_parentview__father",
+        "option_index": 0
+      },
+      {
+        "id": "t_story1",
+        "option_index": 3
+      },
+      {
+        "id": "t_story2",
+        "option_index": 0
+      },
+      {
+        "id": "t_sleep",
+        "option_index": 0
+      },
+      {
+        "id": "t_energy",
+        "option_index": 0
+      },
+      {
+        "id": "t_hard",
+        "option_index": 0
+      },
+      {
+        "id": "t_weak",
+        "option_index": 2
+      },
+      {
+        "id": "t_interest",
+        "option_index": 2
+      },
+      {
+        "id": "t_know",
+        "option_index": 1
+      },
+      {
+        "id": "t_compare",
+        "option_index": 0
+      }
+    ],
+    "preferred_pathways": [
+      "Software engineering (B.Tech CS)",
+      "Data science and analytics"
+    ]
+  },
+  "mother": {
+    "answers": [
+      {
+        "id": "p_role",
+        "option_index": 0
+      },
+      {
+        "id": "p_weather",
+        "option_index": 0
+      },
+      {
+        "id": "p_table",
+        "option_index": 0
+      },
+      {
+        "id": "p_bestat",
+        "option_index": 0
+      },
+      {
+        "id": "p_worry",
+        "option_index": 2
+      },
+      {
+        "id": "p_tenyears",
+        "option_index": 0
+      },
+      {
+        "id": "p_success",
+        "option_index": 0
+      },
+      {
+        "id": "p_whodecides",
+        "option_index": 1
+      },
+      {
+        "id": "p_risk",
+        "option_index": 1
+      },
+      {
+        "id": "p_unsaid",
+        "option_index": 0
+      },
+      {
+        "id": "p_childwants",
+        "option_index": 0
+      },
+      {
+        "id": "p_story1",
+        "option_index": 3
+      },
+      {
+        "id": "p_story2",
+        "option_index": 0
+      },
+      {
+        "id": "p_budget",
+        "option_index": 1
+      },
+      {
+        "id": "p_geo",
+        "option_index": 2
+      },
+      {
+        "id": "p_safety",
+        "option_index": 0
+      },
+      {
+        "id": "p_timeline",
+        "option_index": 1
+      },
+      {
+        "id": "p_profession",
+        "option_index": 2
+      },
+      {
+        "id": "p_compare",
+        "option_index": 0
+      }
+    ],
+    "preferred_pathways": []
+  },
+  "father": {
+    "answers": [
+      {
+        "id": "p_role",
+        "option_index": 0
+      },
+      {
+        "id": "p_weather",
+        "option_index": 0
+      },
+      {
+        "id": "p_table",
+        "option_index": 0
+      },
+      {
+        "id": "p_bestat",
+        "option_index": 0
+      },
+      {
+        "id": "p_worry",
+        "option_index": 2
+      },
+      {
+        "id": "p_tenyears",
+        "option_index": 1
+      },
+      {
+        "id": "p_success",
+        "option_index": 2
+      },
+      {
+        "id": "p_whodecides",
+        "option_index": 0
+      },
+      {
+        "id": "p_risk",
+        "option_index": 1
+      },
+      {
+        "id": "p_unsaid",
+        "option_index": 0
+      },
+      {
+        "id": "p_childwants",
+        "option_index": 0
+      },
+      {
+        "id": "p_story1",
+        "option_index": 3
+      },
+      {
+        "id": "p_story2",
+        "option_index": 0
+      },
+      {
+        "id": "p_budget",
+        "option_index": 1
+      },
+      {
+        "id": "p_geo",
+        "option_index": 2
+      },
+      {
+        "id": "p_safety",
+        "option_index": 0
+      },
+      {
+        "id": "p_timeline",
+        "option_index": 1
+      },
+      {
+        "id": "p_profession",
+        "option_index": 2
+      },
+      {
+        "id": "p_compare",
+        "option_index": 0
+      }
+    ],
+    "preferred_pathways": []
+  }
+}

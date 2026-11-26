@@ -1,0 +1,42 @@
+{
+  "teen": {
+    "answers": [
+      {
+        "id": "t_whodecides",
+        "option_index": 0
+      },
+      {
+        "id": "t_parentview__mother",
+        "option_index": 0
+      },
+      {
+        "id": "t_parentview__father",
+        "option_index": 1
+      }
+    ]
+  },
+  "mother": {
+    "answers": [
+      {
+        "id": "p_whodecides",
+        "option_index": 1
+      },
+      {
+        "id": "p_childwants",
+        "option_index": 0
+      }
+    ]
+  },
+  "father": {
+    "answers": [
+      {
+        "id": "p_whodecides",
+        "option_index": 2
+      },
+      {
+        "id": "p_childwants",
+        "option_index": 0
+      }
+    ]
+  }
+}

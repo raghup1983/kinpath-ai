@@ -1,0 +1,14 @@
+mirror_id,support,classes_present,accuracy
+bestat,16,"aligned,values",1.0
+compare,16,"aligned,information",1.0
+parentview,16,"aligned,constraint,information",0.625
+risk,16,"aligned,constraint,information",0.375
+story1,16,"aligned,information",1.0
+story2,16,"aligned,information",1.0
+success,16,"aligned,values",1.0
+table,16,"aligned,information",1.0
+tenyears,16,"aligned,information,values",0.8125
+unsaid,16,information,0.25
+weather,16,"aligned,information",1.0
+whodecides,16,"aligned,values",0.25
+worry,16,"aligned,information",1.0

@@ -1,0 +1,54 @@
+{
+  "selected_model": "Decision Tree",
+  "selection_metric": "training-only 5-fold stratified CV macro F1",
+  "feature_columns": [
+    "mirror_id",
+    "teen_option_index",
+    "parent_option_index",
+    "same_option",
+    "teen_driver",
+    "parent_driver",
+    "both_drivers_present",
+    "drivers_match",
+    "teen_constraint_present",
+    "parent_constraint_present"
+  ],
+  "classes": [
+    "aligned",
+    "information",
+    "constraint",
+    "values"
+  ],
+  "seed": 42,
+  "source_sha256": "3cb80d49569d65920e274edb0bb121f71fd39eb7b9e3aacb58fe683499ae93a2",
+  "label_source": "prototype_html_rule",
+  "train_rows": 166,
+  "test_rows": 42,
+  "sklearn_version": "1.8.0",
+  "model_sha256": "2fe95802b7712b8a7abd97f67bc6b03884ff8977975e266d1cc71e3c34607a29",
+  "training_csv_sha256": "e45a61305e823d04ce4b4ffaf61ed47b73040d6b9fce68009569c01cb32d91d3",
+  "metrics": {
+    "model": "Decision Tree",
+    "cv_accuracy_mean": 0.9878787878787879,
+    "cv_macro_f1_mean": 0.9841666666666666,
+    "cv_macro_precision_mean": 0.9800000000000001,
+    "cv_macro_recall_mean": 0.99375,
+    "cv_macro_f1_std": 0.03166666666666665,
+    "test_accuracy": 1.0,
+    "test_macro_precision": 1.0,
+    "test_macro_recall": 1.0,
+    "test_macro_f1": 1.0,
+    "selected": true,
+    "group_accuracy": 0.7932692307692307,
+    "group_macro_precision": 0.6474358974358975,
+    "group_macro_recall": 0.6454545454545455,
+    "group_macro_f1": 0.6427558364051255
+  },
+  "limitations": [
+    "Exhaustive rule-labelled pairs; no observed families.",
+    "Reference rule is exact by construction; model approximates it.",
+    "Grouped CV is a diagnostic using all 208 benchmark rows.",
+    "Not validated for real-family decisions; no psychometric claim."
+  ],
+  "deployment_policy": "Use deterministic rules as baseline; model for demonstration only."
+}

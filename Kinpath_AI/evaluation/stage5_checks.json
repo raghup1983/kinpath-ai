@@ -1,0 +1,21 @@
+{
+  "unique_sources": true,
+  "role_cards": true,
+  "explicit_unverified_attributes": true,
+  "retrieval_hit_at_3": true,
+  "unrelated_query_abstains": true,
+  "missing_role_evidence_abstains": true,
+  "career_filter": true,
+  "ranking_preserved": true,
+  "citations_known": true,
+  "all_demo_paths_sourced": true,
+  "consent_gate": true,
+  "wellbeing_gate": true,
+  "sparse_gate": true,
+  "single_parent_supported": true,
+  "no_raw_answers": true,
+  "public_prompt_only": true,
+  "deterministic": true,
+  "index_reload": true,
+  "json_serializable": true
+}

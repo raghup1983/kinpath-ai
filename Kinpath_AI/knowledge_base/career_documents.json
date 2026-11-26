@@ -1,0 +1,144 @@
+[
+  {
+    "id": "NTA-JEE",
+    "careers": [
+      "Software engineering (B.Tech CS)",
+      "Core engineering (mechanical, civil, electrical)"
+    ],
+    "publisher": "NTA",
+    "title": "JEE Main official portal",
+    "url": "https://jeemain.nta.nic.in/",
+    "text": "NTA identifies JEE Main Paper 1 as the B.E./B.Tech examination. Check the applicable information bulletin and institutional criteria.",
+    "keywords": "engineering software computer mechanical civil electrical BTech JEE entrance",
+    "kind": "official_route",
+    "checked_on": "2026-11-26"
+  },
+  {
+    "id": "IITM-DS",
+    "careers": [
+      "Data science and analytics"
+    ],
+    "publisher": "IIT Madras",
+    "title": "Data Science degree FAQ",
+    "url": "https://study.iitm.ac.in/ds/faq.html",
+    "text": "IIT Madras describes a Data Science degree route with a qualifier process and requires completion of Class 12 before foundational registration. Its FAQ mentions mathematics and English in Class 10; check current admissions requirements.",
+    "keywords": "data science analytics mathematics statistics qualifier alternate route",
+    "kind": "official_route",
+    "checked_on": "2026-11-26"
+  },
+  {
+    "id": "NTA-NEET",
+    "careers": [
+      "Medicine (MBBS)"
+    ],
+    "publisher": "NTA",
+    "title": "NEET UG introduction",
+    "url": "https://neet.nta.nic.in/about-department/introduction/",
+    "text": "NEET UG is the common entrance exam for undergraduate medical education in India. Consult the current bulletin and counselling requirements.",
+    "keywords": "medicine MBBS doctor NEET entrance",
+    "kind": "official_route",
+    "checked_on": "2026-11-26"
+  },
+  {
+    "id": "ICAI-CA",
+    "careers": [
+      "Chartered accountancy"
+    ],
+    "publisher": "ICAI",
+    "title": "New Scheme syllabus",
+    "url": "https://www.icai.org/post/syllabus-nset",
+    "text": "The ICAI scheme lists Foundation, Intermediate and Final course levels. Verify current registration and training rules.",
+    "keywords": "chartered accountancy commerce foundation CA",
+    "kind": "official_route",
+    "checked_on": "2026-11-26"
+  },
+  {
+    "id": "CLAT-UG",
+    "careers": [
+      "Law (5-year integrated)"
+    ],
+    "publisher": "Consortium of NLUs",
+    "title": "CLAT 2027 UG eligibility",
+    "url": "https://clat2027.consortiumofnlus.ac.in/clat-2027/ug-eligibility.html",
+    "text": "CLAT 2027 undergraduate eligibility specifies 10+2 or equivalent and category-specific minimum marks. Check current intake and institution requirements.",
+    "keywords": "law legal CLAT admission eligibility",
+    "kind": "official_route",
+    "checked_on": "2026-11-26"
+  },
+  {
+    "id": "UPSC-CSE",
+    "careers": [
+      "Civil services route (BA then UPSC)"
+    ],
+    "publisher": "UPSC",
+    "title": "Examination FAQs",
+    "url": "https://www.upsc.gov.in/about-us/divisions/examination/",
+    "text": "The Civil Services exam requires a recognized university degree or equivalent qualification. Verify the current notice.",
+    "keywords": "civil services IAS UPSC degree",
+    "kind": "official_route",
+    "checked_on": "2026-11-26"
+  },
+  {
+    "id": "NCHM-HHA",
+    "careers": [
+      "Hospitality and culinary"
+    ],
+    "publisher": "NCHMCT",
+    "title": "BSc Hospitality and Hotel Administration",
+    "url": "https://nchm.gov.in/admission/bsc-hospitality-and-hotel-administration-generic",
+    "text": "NCHMCT describes a three-year full-time hospitality degree with an optional fourth honours year and practical training.",
+    "keywords": "hospitality hotel culinary catering practical training",
+    "kind": "official_route",
+    "checked_on": "2026-11-26"
+  },
+  {
+    "id": "UPSC-NDA",
+    "careers": [
+      "Defence (NDA / officer entry)"
+    ],
+    "publisher": "UPSC",
+    "title": "NDA and Naval Academy exam II 2026",
+    "url": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-ii-2026/",
+    "text": "UPSC publishes a separate NDA and Naval Academy examination notice; consult it for eligibility and medical criteria.",
+    "keywords": "defence officer NDA naval academy",
+    "kind": "official_route",
+    "checked_on": "2026-11-26"
+  },
+  {
+    "id": "DGT-CTS",
+    "careers": [
+      "Skilled trades and technical diploma"
+    ],
+    "publisher": "Directorate General of Training",
+    "title": "Craftsmen Training Scheme",
+    "url": "https://www.dgt.gov.in/en/CTS",
+    "text": "The Craftsmen Training Scheme provides systematic training in vocational trades. Check local trade eligibility and duration. ITI is not necessarily equivalent to a diploma.",
+    "keywords": "ITI vocational skilled trades training",
+    "kind": "official_route",
+    "checked_on": "2026-11-26"
+  },
+  {
+    "id": "NTA-ARCH",
+    "careers": [
+      "Architecture"
+    ],
+    "publisher": "NTA",
+    "title": "JEE Main architecture paper",
+    "url": "https://jeemain.nta.nic.in/",
+    "text": "NTA identifies a JEE Main Paper 2 for architecture and planning. Check the architecture-specific paper and admission regulations.",
+    "keywords": "architecture BArch planning admission",
+    "kind": "official_route",
+    "checked_on": "2026-11-26"
+  },
+  {
+    "id": "ILO-AI",
+    "careers": [],
+    "publisher": "ILO",
+    "title": "AI exposure indicators and jobs",
+    "url": "https://www.ilo.org/resource/news/new-ilo-brief-explains-what-ai-exposure-indicators-reveal-about-jobs",
+    "text": "ILO cautions that AI exposure indicators must be considered alongside actual employment, wage and job-transition evidence and broader conditions. Exposure alone does not establish future job loss or demand.",
+    "keywords": "AI automation exposure employment labour market demand uncertainty",
+    "kind": "general_context",
+    "checked_on": "2026-11-26"
+  }
+]

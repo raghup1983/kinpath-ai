@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "audience": "counsellor_only",
+  "prototype_only": true,
+  "status": "provisional_shortlist",
+  "generation_mode": "deterministic_retrieval_grounded",
+  "candidates": [
+    {
+      "career": "Software engineering (B.Tech CS)",
+      "common_ground_score": 0.8291,
+      "score_interpretation": "heuristic, not probability",
+      "estimated_cost_lakh_inr_prototype": 12,
+      "estimated_years_prototype": 4,
+      "cost_and_duration_status": "unverified prototype estimates",
+      "route_evidence_status": "partially_sourced",
+      "route_evidence": [
+        {
+          "id": "NTA-JEE",
+          "careers": [
+            "Software engineering (B.Tech CS)",
+            "Core engineering (mechanical, civil, electrical)"
+          ],
+          "publisher": "NTA",
+          "title": "JEE Main official portal",
+          "url": "https://jeemain.nta.nic.in/",
+          "text": "NTA identifies JEE Main Paper 1 as the B.E./B.Tech examination. Check the applicable information bulletin and institutional criteria.",
+          "keywords": "engineering software computer mechanical civil electrical BTech JEE entrance",
+          "kind": "official_route",
+          "checked_on": "2026-11-26",
+          "retrieval_score": 0.3786
+        }
+      ],
+      "verification_tasks": [
+        "Confirm actual eligibility, total cost and duration with the institution.",
+        "Obtain recent India-specific employment and wage evidence.",
+        "Ask the student privately whether they want to explore this route."
+      ],
+      "bridge_action": "Compare a staged exposure or an alternative institution within confirmed family constraints; verify feasibility first.",
+      "counsellor_checks": {
+        "mother": {
+          "blockers": [],
+          "verification_required": [
+            "Confirm actual duration and earning age: timeline: earning by 24–25",
+            "Confirm actual fees against budget band: ₹5–15 L"
+          ],
+          "discussion": []
+        },
+        "father": {
+          "blockers": [],
+          "verification_required": [
+            "Confirm actual duration and earning age: timeline: earning by 24–25",
+            "Confirm actual fees against budget band: ₹5–15 L"
+          ],
+          "discussion": []
+        }
+      }
+    },
+    {
+      "career": "Data science and analytics",
+      "common_ground_score": 0.7973,
+      "score_interpretation": "heuristic, not probability",
+      "estimated_cost_lakh_inr_prototype": 8,
+      "estimated_years_prototype": 4,
+      "cost_and_duration_status": "unverified prototype estimates",
+      "route_evidence_status": "partially_sourced",
+      "route_evidence": [
+        {
+          "id": "IITM-DS",
+          "careers": [
+            "Data science and analytics"
+          ],
+          "publisher": "IIT Madras",
+          "title": "Data Science degree FAQ",
+          "url": "https://study.iitm.ac.in/ds/faq.html",
+          "text": "IIT Madras describes a Data Science degree route with a qualifier process and requires completion of Class 12 before foundational registration. Its FAQ mentions mathematics and English in Class 10; check current admissions requirements.",
+          "keywords": "data science analytics mathematics statistics qualifier alternate route",
+          "kind": "official_route",
+          "checked_on": "2026-11-26",
+          "retrieval_score": 0.3995
+        }
+      ],
+      "verification_tasks": [
+        "Confirm actual eligibility, total cost and duration with the institution.",
+        "Obtain recent India-specific employment and wage evidence.",
+        "Ask the student privately whether they want to explore this route."
+      ],
+      "bridge_action": "Compare a staged exposure or an alternative institution within confirmed family constraints; verify feasibility first.",
+      "counsellor_checks": {
+        "mother": {
+          "blockers": [],
+          "verification_required": [
+            "Confirm actual duration and earning age: timeline: earning by 24–25",
+            "Confirm actual fees against budget band: ₹5–15 L"
+          ],
+          "discussion": []
+        },
+        "father": {
+          "blockers": [],
+          "verification_required": [
+            "Confirm actual duration and earning age: timeline: earning by 24–25",
+            "Confirm actual fees against budget band: ₹5–15 L"
+          ],
+          "discussion": []
+        }
+      }
+    },
+    {
+      "career": "Core engineering (mechanical, civil, electrical)",
+      "common_ground_score": 0.7852,
+      "score_interpretation": "heuristic, not probability",
+      "estimated_cost_lakh_inr_prototype": 10,
+      "estimated_years_prototype": 4,
+      "cost_and_duration_status": "unverified prototype estimates",
+      "route_evidence_status": "partially_sourced",
+      "route_evidence": [
+        {
+          "id": "NTA-JEE",
+          "careers": [
+            "Software engineering (B.Tech CS)",
+            "Core engineering (mechanical, civil, electrical)"
+          ],
+          "publisher": "NTA",
+          "title": "JEE Main official portal",
+          "url": "https://jeemain.nta.nic.in/",
+          "text": "NTA identifies JEE Main Paper 1 as the B.E./B.Tech examination. Check the applicable information bulletin and institutional criteria.",
+          "keywords": "engineering software computer mechanical civil electrical BTech JEE entrance",
+          "kind": "official_route",
+          "checked_on": "2026-11-26",
+          "retrieval_score": 0.4736
+        }
+      ],
+      "verification_tasks": [
+        "Confirm actual eligibility, total cost and duration with the institution.",
+        "Obtain recent India-specific employment and wage evidence.",
+        "Ask the student privately whether they want to explore this route."
+      ],
+      "bridge_action": "Compare a staged exposure or an alternative institution within confirmed family constraints; verify feasibility first.",
+      "counsellor_checks": {
+        "mother": {
+          "blockers": [],
+          "verification_required": [
+            "Confirm actual duration and earning age: timeline: earning by 24–25",
+            "Confirm actual fees against budget band: ₹5–15 L"
+          ],
+          "discussion": []
+        },
+        "father": {
+          "blockers": [],
+          "verification_required": [
+            "Confirm actual duration and earning age: timeline: earning by 24–25",
+            "Confirm actual fees against budget band: ₹5–15 L"
+          ],
+          "discussion": []
+        }
+      }
+    }
+  ],
+  "gap_actions": [
+    {
+      "gap": "information",
+      "count": 4,
+      "action": "Check the facts together with primary sources."
+    },
+    {
+      "gap": "values",
+      "count": 3,
+      "action": "Discuss differing priorities with a counsellor; facts alone cannot resolve values."
+    },
+    {
+      "gap": "aligned",
+      "count": 19,
+      "action": "Confirm apparent agreement reflects the student’s own preference."
+    }
+  ],
+  "parent_parent_discussion_required": true,
+  "general_ai_context": [
+    {
+      "id": "ILO-AI",
+      "careers": [],
+      "publisher": "ILO",
+      "title": "AI exposure indicators and jobs",
+      "url": "https://www.ilo.org/resource/news/new-ilo-brief-explains-what-ai-exposure-indicators-reveal-about-jobs",
+      "text": "ILO cautions that AI exposure indicators must be considered alongside actual employment, wage and job-transition evidence and broader conditions. Exposure alone does not establish future job loss or demand.",
+      "keywords": "AI automation exposure employment labour market demand uncertainty",
+      "kind": "general_context",
+      "checked_on": "2026-11-26",
+      "retrieval_score": 0.4735
+    }
+  ],
+  "limitations": [
+    "Fit scores are unvalidated heuristics, not success probabilities.",
+    "Costs and durations are prototype estimates; salaries, demand and role-specific AI impacts are unverified.",
+    "Official route evidence is partial; recheck current rules."
+  ],
+  "opening": "Let each family member describe what matters to them. Discuss caregivers’ differing priorities first, without revealing private answers. Treat the shortlist as a starting point, not a verdict. Verify costs, eligibility and constraints together, and allow the student to disagree without pressure.",
+  "model_diagnostics": {
+    "selected_model": "Decision Tree",
+    "ready_pairs": 26,
+    "rule_ml_disagreements": 0,
+    "policy": "Rule labels govern the prototype; ML is experimental."
+  }
+}

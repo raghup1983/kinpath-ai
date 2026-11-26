@@ -1,0 +1,1864 @@
+[
+  {
+    "id": "t_weather",
+    "core": true,
+    "first": true,
+    "track": "teen",
+    "type": "picture",
+    "mirror": "weather",
+    "stems": [
+      "If this week of yours were weather, which would it be?",
+      "Pick the sky that matches your week.",
+      "Which weather is closest to how the last seven days felt?"
+    ],
+    "icons": [
+      "sun",
+      "cloud",
+      "rain",
+      "storm"
+    ],
+    "opts": [
+      {
+        "t": "Clear sky",
+        "s": {
+          "pressure": -2
+        }
+      },
+      {
+        "t": "Cloudy, but fine",
+        "s": {
+          "pressure": 0
+        }
+      },
+      {
+        "t": "Steady rain",
+        "s": {
+          "pressure": 1
+        }
+      },
+      {
+        "t": "Storm",
+        "s": {
+          "pressure": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "t_table",
+    "core": true,
+    "track": "teen",
+    "type": "picture",
+    "mirror": "table",
+    "stems": [
+      "Which of these pictures looks like your family's dinner table?",
+      "Pick the shape your family makes at dinner.",
+      "If someone drew your dinner table from above, which would it be?"
+    ],
+    "icons": [
+      "circle",
+      "head",
+      "apart",
+      "phones"
+    ],
+    "opts": [
+      {
+        "t": "Everyone in a circle, talk flows",
+        "s": {
+          "pressure": -1,
+          "voice": 1
+        },
+        "driver": "belonging"
+      },
+      {
+        "t": "One person talks, the rest listen",
+        "s": {
+          "voice": -1,
+          "pressure": 1
+        }
+      },
+      {
+        "t": "I sit a little apart",
+        "s": {
+          "voice": 0,
+          "pressure": 1
+        }
+      },
+      {
+        "t": "Everyone busy with their own thing",
+        "s": {
+          "pressure": 0,
+          "voice": 0
+        }
+      }
+    ]
+  },
+  {
+    "id": "t_bestat",
+    "track": "teen",
+    "type": "strength",
+    "mirror": "bestat",
+    "lean": [
+      "Engineering & technology",
+      "Education & social care",
+      "Creative & design",
+      "Business & finance"
+    ],
+    "stems": [
+      "What are you best at, in your own opinion, not your report card's?",
+      "When something comes easily to you and hard to others, what is it usually?",
+      "Which of these sounds most like you at your best?"
+    ],
+    "opts": [
+      {
+        "t": "Working out how things work, taking them apart, fixing them",
+        "s": {},
+        "driver": "mastery"
+      },
+      {
+        "t": "Reading people, calming a room, getting a group to agree",
+        "s": {},
+        "driver": "belonging"
+      },
+      {
+        "t": "Making things: drawing, building, writing, designing",
+        "s": {
+          "explore": 1
+        },
+        "driver": "meaning"
+      },
+      {
+        "t": "Competing, pushing, finishing first",
+        "s": {},
+        "driver": "standing"
+      }
+    ]
+  },
+  {
+    "id": "t_worry",
+    "track": "teen",
+    "type": "open",
+    "mirror": "worry",
+    "stems": [
+      "What do you worry about most when you think about the next two years?",
+      "When the future comes up at home, what is the thought you keep to yourself?",
+      "Finish the sentence: the thing about Class 11 and 12 that worries me is…"
+    ],
+    "opts": [
+      {
+        "t": "Choosing wrong and being stuck with it",
+        "s": {
+          "clarity": -1,
+          "pressure": 1
+        }
+      },
+      {
+        "t": "Disappointing my parents",
+        "s": {
+          "pressure": 2,
+          "voice": -1
+        }
+      },
+      {
+        "t": "Not being good enough at the thing I actually want",
+        "s": {
+          "efficacy": -1,
+          "voice": 1
+        }
+      },
+      {
+        "t": "Honestly, I don't think about it much yet",
+        "s": {
+          "clarity": -2,
+          "pressure": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "t_tenyears",
+    "track": "teen",
+    "type": "future",
+    "mirror": "tenyears",
+    "lean": [
+      null,
+      "Business & finance",
+      null,
+      null
+    ],
+    "stems": [
+      "It is {years} years from now and you are {age}. What does an ordinary Tuesday look like?",
+      "Picture yourself at {age}. Which of these is closest to the life you see?",
+      "If a film showed one normal weekday of your life at {age}, which scene is in it?"
+    ],
+    "opts": [
+      {
+        "t": "A steady job, a good salary, my own place, weekends free",
+        "s": {
+          "explore": -1,
+          "clarity": 1
+        },
+        "driver": "money"
+      },
+      {
+        "t": "Running something of my own, uncertain but mine",
+        "s": {
+          "explore": 2,
+          "voice": 1
+        },
+        "driver": "mastery"
+      },
+      {
+        "t": "Work that matters to someone, even if it pays less",
+        "s": {
+          "explore": 1,
+          "voice": 1
+        },
+        "driver": "meaning"
+      },
+      {
+        "t": "I can see the house and the people, but not the work",
+        "s": {
+          "clarity": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "t_success",
+    "track": "teen",
+    "type": "reflective",
+    "mirror": "success",
+    "stems": [
+      "When you hear the word success, what comes first?",
+      "Which of these would make you feel, at {age}, that it worked out?",
+      "What would your definition of a successful life be, if nobody else got a vote?"
+    ],
+    "opts": [
+      {
+        "t": "Earning well enough that money is never the problem",
+        "driver": "money",
+        "s": {}
+      },
+      {
+        "t": "Being respected for what I know or do",
+        "driver": "standing",
+        "s": {}
+      },
+      {
+        "t": "Doing work I would do even if nobody watched",
+        "driver": "meaning",
+        "s": {}
+      },
+      {
+        "t": "Being close to the people I love and having time for them",
+        "driver": "belonging",
+        "s": {}
+      }
+    ]
+  },
+  {
+    "id": "t_whodecides",
+    "core": true,
+    "track": "teen",
+    "type": "circular",
+    "mirror": "whodecides",
+    "stems": [
+      "When the stream decision is finally made, who will have decided it?",
+      "Be honest: how will the Class 11 choice actually get made in your house?",
+      "If a friend asked who picks your stream, what would you say?"
+    ],
+    "opts": [
+      {
+        "t": "I will, and my parents will back me",
+        "s": {
+          "voice": 2,
+          "pressure": -1
+        }
+      },
+      {
+        "t": "We'll decide together, and I'll have real say",
+        "s": {
+          "voice": 1
+        }
+      },
+      {
+        "t": "My parents will decide and I'll go along",
+        "s": {
+          "voice": -2,
+          "pressure": 1
+        }
+      },
+      {
+        "t": "It will look like my choice, but it won't be",
+        "s": {
+          "voice": -1,
+          "pressure": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "t_risk",
+    "track": "teen",
+    "type": "reflective",
+    "mirror": "risk",
+    "stems": [
+      "If your first choice didn't work out for a few years, could your family manage that?",
+      "How safe does your path need to be, given your family's situation?",
+      "If your first choice were uncertain for three years, could your family carry that?"
+    ],
+    "opts": [
+      {
+        "t": "Quite a lot; a wrong turn would be fine",
+        "s": {
+          "explore": 2
+        }
+      },
+      {
+        "t": "Some, if there is a fallback",
+        "s": {
+          "explore": 1
+        }
+      },
+      {
+        "t": "Very little; it needs to work first time",
+        "s": {
+          "explore": -1
+        },
+        "con": "low risk tolerance (teen's view)"
+      },
+      {
+        "t": "I don't know; it isn't something we talk about at home",
+        "s": {
+          "voice": -1
+        },
+        "con": "budget not discussed with child (teen's view)"
+      }
+    ]
+  },
+  {
+    "id": "t_unsaid",
+    "track": "teen",
+    "type": "projective",
+    "mirror": "unsaid",
+    "stems": [
+      "Finish the sentence: the one thing I have not said to my parents about my future is…",
+      "If you could leave a note on the fridge that they would read without reacting, it would say…",
+      "What do you stop yourself from saying at dinner?"
+    ],
+    "opts": [
+      {
+        "t": "That I don't want the career they assume I want",
+        "s": {
+          "voice": 2,
+          "pressure": 1
+        }
+      },
+      {
+        "t": "That I'm scared I can't do what they expect",
+        "s": {
+          "efficacy": -2,
+          "pressure": 2
+        }
+      },
+      {
+        "t": "That I want to study somewhere else, away from home",
+        "s": {
+          "explore": 1,
+          "voice": 1
+        },
+        "con": "wants to study away from home (teen's view)"
+      },
+      {
+        "t": "Nothing, really; they know what I think",
+        "s": {
+          "pressure": -2,
+          "voice": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "t_parentview",
+    "track": "teen",
+    "type": "circular",
+    "mirror": "parentview",
+    "per": [
+      "mother",
+      "father"
+    ],
+    "stems": [
+      "If {parent} answered for you, what would they say you want to be?",
+      "Imagine {parent} filling this form in your name. Their answer to 'what my child wants' would be…",
+      "How close is {parent}'s picture of your future to your own?"
+    ],
+    "opts": [
+      {
+        "t": "Exactly what I want; we've talked and they listen",
+        "s": {
+          "voice": 1,
+          "pressure": -1
+        }
+      },
+      {
+        "t": "What they want; they assume I agree",
+        "s": {
+          "voice": -1,
+          "pressure": 1
+        }
+      },
+      {
+        "t": "Their own line of work, or whatever pays most",
+        "s": {
+          "voice": -1
+        },
+        "con": "family profession or income pull (teen's view)"
+      },
+      {
+        "t": "They'd say they don't know, and they'd be right",
+        "s": {
+          "clarity": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "t_story1",
+    "track": "teen",
+    "type": "projective",
+    "mirror": "story1",
+    "stems": [
+      "{teenname} opens the Class 10 result and it is much better than expected. The first thing {teenname} feels is…",
+      "A student in {city} gets a result far above what anyone predicted. What goes through their head first?",
+      "Finish the story: the marks came, they were brilliant, and {teenname} thought…"
+    ],
+    "opts": [
+      {
+        "t": "Relief: now nobody can argue with what I choose",
+        "s": {
+          "voice": 2,
+          "pressure": 1
+        }
+      },
+      {
+        "t": "Pressure: now they'll expect even more",
+        "s": {
+          "pressure": 2,
+          "efficacy": -1
+        }
+      },
+      {
+        "t": "Pride, and wanting to tell everyone",
+        "s": {
+          "efficacy": 1
+        },
+        "driver": "standing"
+      },
+      {
+        "t": "Nothing much; marks don't tell me what I want",
+        "s": {
+          "voice": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "t_story2",
+    "track": "teen",
+    "type": "projective",
+    "mirror": "story2",
+    "stems": [
+      "{teenname} tells the family at dinner about wanting to be {career}. In your house, what happens next?",
+      "A student announces an unexpected career plan at {moment}. In your house, the next line would be…",
+      "Finish the scene: 'I want to be {career}', said {teenname}. And then…"
+    ],
+    "opts": [
+      {
+        "t": "Questions, but real ones; they want to understand",
+        "s": {
+          "pressure": -1,
+          "voice": 1
+        }
+      },
+      {
+        "t": "'We'll see', and the subject changes",
+        "s": {
+          "pressure": 1,
+          "voice": -1
+        }
+      },
+      {
+        "t": "A list of reasons it won't work",
+        "s": {
+          "pressure": 2,
+          "voice": -1
+        }
+      },
+      {
+        "t": "They say yes, but I can tell they're worried",
+        "s": {
+          "pressure": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "t_sleep",
+    "core": true,
+    "track": "teen",
+    "type": "strength",
+    "stems": [
+      "In a normal school week, how is your sleep?",
+      "Think about the last two weeks. Which describes your nights?",
+      "How rested do you wake up on a school day?"
+    ],
+    "opts": [
+      {
+        "t": "Fine; I sleep enough and wake up okay",
+        "s": {
+          "body": 2
+        }
+      },
+      {
+        "t": "Short, because of studies or screens, but I manage",
+        "s": {
+          "body": 0
+        }
+      },
+      {
+        "t": "Broken; I lie awake thinking about things",
+        "s": {
+          "body": -2,
+          "pressure": 2
+        }
+      },
+      {
+        "t": "Long, but I still wake up tired",
+        "s": {
+          "body": -2,
+          "pressure": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "t_energy",
+    "core": true,
+    "track": "teen",
+    "type": "strength",
+    "stems": [
+      "Where does your energy go when it is yours to spend?",
+      "Outside school and tuition, what do you actually do with free time?",
+      "If you had a free afternoon, what would you do?"
+    ],
+    "opts": [
+      {
+        "t": "Sport, movement, being outside",
+        "s": {
+          "body": 2
+        }
+      },
+      {
+        "t": "Making or learning something on my own",
+        "s": {
+          "efficacy": 1
+        },
+        "driver": "mastery"
+      },
+      {
+        "t": "Friends, talking, being with people",
+        "s": {
+          "body": 1
+        },
+        "driver": "belonging"
+      },
+      {
+        "t": "Not much; by the time school and tuition end, I'm done",
+        "s": {
+          "body": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "t_hard",
+    "track": "teen",
+    "type": "strength",
+    "stems": [
+      "When something is hard for you at school, what do you usually do?",
+      "Think of a subject like {subject} on a bad day. What is your move?",
+      "How do you handle being stuck?"
+    ],
+    "opts": [
+      {
+        "t": "Keep at it until it gives; I like the fight",
+        "s": {
+          "efficacy": 2
+        }
+      },
+      {
+        "t": "Ask someone; I learn better with help",
+        "s": {
+          "efficacy": 1
+        },
+        "driver": "belonging"
+      },
+      {
+        "t": "Switch to something I'm good at and come back later",
+        "s": {
+          "efficacy": 0,
+          "explore": 1
+        }
+      },
+      {
+        "t": "Assume I'm not built for it",
+        "s": {
+          "efficacy": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "t_weak",
+    "track": "teen",
+    "type": "strength",
+    "stems": [
+      "Which of these is most true about where you struggle?",
+      "If you had to name the thing that trips you up most, it would be…",
+      "What gets in your way more than ability does?"
+    ],
+    "opts": [
+      {
+        "t": "Starting; I put things off until it's urgent",
+        "s": {
+          "efficacy": -1
+        }
+      },
+      {
+        "t": "Pressure; I know it, then go blank in the exam",
+        "s": {
+          "pressure": 2,
+          "efficacy": -1
+        }
+      },
+      {
+        "t": "Boredom; if it doesn't interest me I can't force it",
+        "s": {
+          "voice": 1,
+          "explore": 1
+        }
+      },
+      {
+        "t": "Confidence; I don't speak up even when I'm right",
+        "s": {
+          "efficacy": -1,
+          "voice": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "t_interest",
+    "track": "teen",
+    "type": "open",
+    "stems": [
+      "Which subject would you keep if you could keep only one?",
+      "If the timetable had only one class a day, which would you want it to be?",
+      "Which subject do you lose track of time in?"
+    ],
+    "opts": [
+      {
+        "t": "Whichever one my parents think matters most",
+        "s": {
+          "voice": -2
+        }
+      },
+      {
+        "t": "The one I score best in",
+        "s": {
+          "efficacy": 1
+        }
+      },
+      {
+        "t": "The one I enjoy, even if my marks there are ordinary",
+        "s": {
+          "voice": 2,
+          "explore": 1
+        }
+      },
+      {
+        "t": "None; what I really like isn't a school subject",
+        "s": {
+          "voice": 1,
+          "explore": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "t_know",
+    "track": "teen",
+    "type": "open",
+    "stems": [
+      "Think of the career you would name today if someone asked. How do you know what it is actually like?",
+      "Where does your picture of that career come from?",
+      "If you had to defend your current first choice, what would you point to?"
+    ],
+    "opts": [
+      {
+        "t": "I've talked to someone who does it about their real day",
+        "s": {
+          "ground": 2,
+          "clarity": 1
+        }
+      },
+      {
+        "t": "I've tried a piece of it myself",
+        "s": {
+          "ground": 2,
+          "efficacy": 1
+        }
+      },
+      {
+        "t": "Films, videos, or what people around me say",
+        "s": {
+          "ground": -1
+        }
+      },
+      {
+        "t": "I couldn't name one today",
+        "s": {
+          "clarity": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "t_compare",
+    "track": "teen",
+    "type": "circular",
+    "mirror": "compare",
+    "stems": [
+      "When relatives compare you with a cousin at {moment}, what do your parents do?",
+      "How does your family handle comparisons with other children?",
+      "After a relative asks 'and what will you do?', what happens on the way home?"
+    ],
+    "opts": [
+      {
+        "t": "They defend me, and mean it",
+        "s": {
+          "pressure": -2
+        }
+      },
+      {
+        "t": "They laugh it off, but it comes up later",
+        "s": {
+          "pressure": 1
+        }
+      },
+      {
+        "t": "They agree with the relative",
+        "s": {
+          "pressure": 2,
+          "voice": -1
+        }
+      },
+      {
+        "t": "Nobody compares; it's not that kind of family",
+        "s": {
+          "pressure": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "p_role",
+    "core": true,
+    "first": true,
+    "track": "parent",
+    "type": "open",
+    "stems": [
+      "Which describes your own working life today?",
+      "How do your own days mostly run?",
+      "Where does most of your own time go in a normal week?"
+    ],
+    "opts": [
+      {
+        "t": "Working outside the home, employed",
+        "role": "working",
+        "s": {}
+      },
+      {
+        "t": "Running the home; the household is my work",
+        "role": "home",
+        "s": {}
+      },
+      {
+        "t": "Running a family business or practice",
+        "role": "business",
+        "s": {},
+        "con": "family business or practice in the household"
+      },
+      {
+        "t": "Away for long stretches (posting, travel, shifts)",
+        "role": "away",
+        "s": {}
+      }
+    ]
+  },
+  {
+    "id": "p_weather",
+    "core": true,
+    "track": "parent",
+    "type": "picture",
+    "mirror": "weather",
+    "stems": [
+      "If this week at home were weather, which would it be?",
+      "Pick the sky that matches the household this week.",
+      "Which weather is closest to how the last seven days felt at home?"
+    ],
+    "icons": [
+      "sun",
+      "cloud",
+      "rain",
+      "storm"
+    ],
+    "opts": [
+      {
+        "t": "Clear sky",
+        "s": {
+          "pressure": -2
+        }
+      },
+      {
+        "t": "Cloudy, but fine",
+        "s": {
+          "pressure": 0
+        }
+      },
+      {
+        "t": "Steady rain",
+        "s": {
+          "pressure": 1
+        }
+      },
+      {
+        "t": "Storm",
+        "s": {
+          "pressure": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "p_table",
+    "core": true,
+    "track": "parent",
+    "type": "picture",
+    "mirror": "table",
+    "stems": [
+      "Which of these pictures looks like your family's dinner table?",
+      "Pick the shape your family makes at dinner.",
+      "If someone drew your dinner table from above, which would it be?"
+    ],
+    "icons": [
+      "circle",
+      "head",
+      "apart",
+      "phones"
+    ],
+    "opts": [
+      {
+        "t": "Everyone in a circle, talk flows",
+        "s": {
+          "childled": 1,
+          "pressure": -1
+        }
+      },
+      {
+        "t": "One person talks, the rest listen",
+        "s": {
+          "childled": -1,
+          "pressure": 1
+        }
+      },
+      {
+        "t": "My child sits a little apart",
+        "s": {
+          "pressure": 1
+        }
+      },
+      {
+        "t": "Everyone busy with their own thing",
+        "s": {}
+      }
+    ]
+  },
+  {
+    "id": "p_bestat",
+    "track": "parent",
+    "type": "strength",
+    "mirror": "bestat",
+    "lean": [
+      "Engineering & technology",
+      "Education & social care",
+      "Creative & design",
+      "Business & finance"
+    ],
+    "stems": [
+      "What is your child best at, leaving marks aside?",
+      "When something comes easily to your child and hard to others, what is it?",
+      "Which of these sounds most like your child at their best?"
+    ],
+    "opts": [
+      {
+        "t": "Working out how things work, fixing, building",
+        "s": {},
+        "driver": "mastery"
+      },
+      {
+        "t": "People: reading a room, getting others along",
+        "s": {},
+        "driver": "belonging"
+      },
+      {
+        "t": "Making things: drawing, writing, designing",
+        "s": {},
+        "driver": "meaning"
+      },
+      {
+        "t": "Competing and winning",
+        "s": {},
+        "driver": "standing"
+      }
+    ]
+  },
+  {
+    "id": "p_worry",
+    "track": "parent",
+    "type": "open",
+    "mirror": "worry",
+    "stems": [
+      "What do you think your child worries about most when they think about the next two years?",
+      "If your child could say one fear aloud about their future, what would it be?",
+      "Finish the sentence as your child would: the thing that worries me about Class 11 and 12 is…"
+    ],
+    "opts": [
+      {
+        "t": "Choosing wrong and being stuck",
+        "s": {}
+      },
+      {
+        "t": "Disappointing us",
+        "s": {
+          "pressure": 1
+        }
+      },
+      {
+        "t": "Not being good enough at what they want",
+        "s": {}
+      },
+      {
+        "t": "I don't think they worry about it yet",
+        "s": {
+          "aware": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "p_tenyears",
+    "track": "parent",
+    "type": "future",
+    "mirror": "tenyears",
+    "lean": [
+      null,
+      "Business & finance",
+      null,
+      null
+    ],
+    "stems": [
+      "It is {years} years from now and your child is {age}. What does an ordinary Tuesday look like for them?",
+      "Picture your child at {age}. Which life do you see?",
+      "If a film showed one weekday of your child's life at {age}, which scene is in it?"
+    ],
+    "opts": [
+      {
+        "t": "A steady job, a good salary, their own place, settled",
+        "s": {
+          "open": -1
+        },
+        "fear": "financial",
+        "driver": "money"
+      },
+      {
+        "t": "Running something of their own, uncertain but theirs",
+        "s": {
+          "open": 1
+        },
+        "driver": "mastery"
+      },
+      {
+        "t": "Work that matters to them, even if it pays less",
+        "s": {
+          "open": 1
+        },
+        "driver": "meaning"
+      },
+      {
+        "t": "Respected in a profession people recognise",
+        "s": {
+          "open": -1
+        },
+        "fear": "standing",
+        "driver": "standing"
+      }
+    ]
+  },
+  {
+    "id": "p_success",
+    "track": "parent",
+    "type": "reflective",
+    "mirror": "success",
+    "stems": [
+      "When you think of your child's success, what comes first?",
+      "Which of these would make you feel, when your child is {age}, that it worked out?",
+      "What is success for your child, in one line?"
+    ],
+    "opts": [
+      {
+        "t": "Financial security so that money is never their problem",
+        "driver": "money",
+        "fear": "financial",
+        "s": {}
+      },
+      {
+        "t": "Respect: a profession people recognise and value",
+        "driver": "standing",
+        "fear": "standing",
+        "s": {}
+      },
+      {
+        "t": "Doing work they love and would choose again",
+        "driver": "meaning",
+        "s": {
+          "open": 1
+        }
+      },
+      {
+        "t": "A good family life and time for the people they love",
+        "driver": "belonging",
+        "s": {}
+      }
+    ]
+  },
+  {
+    "id": "p_whodecides",
+    "core": true,
+    "track": "parent",
+    "type": "circular",
+    "mirror": "whodecides",
+    "stems": [
+      "When the stream decision is finally made, who will have decided it?",
+      "Be honest: how will the Class 11 choice actually get made in your house?",
+      "If your child told a friend who picks their stream, what would they say?"
+    ],
+    "opts": [
+      {
+        "t": "My child, with our backing",
+        "s": {
+          "childled": 2,
+          "rigid": -1
+        }
+      },
+      {
+        "t": "Together, and my child will have real say",
+        "s": {
+          "childled": 1
+        }
+      },
+      {
+        "t": "We will; they are too young to see the consequences",
+        "s": {
+          "childled": -2,
+          "rigid": 2
+        }
+      },
+      {
+        "t": "It will look like their choice, but we'll steer it",
+        "s": {
+          "childled": -1,
+          "rigid": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "p_risk",
+    "track": "parent",
+    "type": "reflective",
+    "mirror": "risk",
+    "stems": [
+      "How much risk can your family afford for your child to take with their future?",
+      "If your child's first choice were uncertain for three years, could the family carry that?",
+      "How safe does the path need to be, given your situation?"
+    ],
+    "opts": [
+      {
+        "t": "Quite a lot; a wrong turn would be recoverable",
+        "s": {
+          "open": 2
+        }
+      },
+      {
+        "t": "Some, if there is a fallback",
+        "s": {
+          "open": 1
+        }
+      },
+      {
+        "t": "Very little; it needs to work first time",
+        "s": {
+          "open": -1,
+          "rigid": 1
+        },
+        "fear": "financial",
+        "con": "low risk tolerance"
+      },
+      {
+        "t": "I don't want my child to know how little",
+        "s": {
+          "pressure": 1
+        },
+        "con": "budget not discussed with child"
+      }
+    ]
+  },
+  {
+    "id": "p_unsaid",
+    "track": "parent",
+    "type": "projective",
+    "mirror": "unsaid",
+    "stems": [
+      "Finish the sentence: the one thing I have not said to my child about their future is…",
+      "If you could leave a note your child would read without reacting, it would say…",
+      "What is the thought you edit out before you speak at the dinner table?"
+    ],
+    "opts": [
+      {
+        "t": "That I'm afraid they are not strong enough for what they want",
+        "s": {
+          "pressure": 1
+        }
+      },
+      {
+        "t": "That I want them to do what I couldn't",
+        "s": {
+          "rigid": 1
+        },
+        "fear": "regret",
+        "con": "parent's unfulfilled ambition"
+      },
+      {
+        "t": "That money is tighter than they think",
+        "s": {},
+        "fear": "financial",
+        "con": "budget tighter than child knows"
+      },
+      {
+        "t": "Nothing; we say what we think in this house",
+        "s": {
+          "pressure": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "p_childwants",
+    "track": "parent",
+    "type": "circular",
+    "mirror": "parentview",
+    "stems": [
+      "If your child answered for you, what would they say you want them to be?",
+      "Imagine your child describing your expectations to a friend. They'd say…",
+      "What does your child believe you expect of them?"
+    ],
+    "opts": [
+      {
+        "t": "Exactly what I do want; we've talked",
+        "s": {
+          "pressure": -1
+        }
+      },
+      {
+        "t": "Something more demanding than I actually expect",
+        "s": {
+          "pressure": 1
+        }
+      },
+      {
+        "t": "My own profession or one like it",
+        "s": {
+          "rigid": 1
+        },
+        "con": "family profession pull"
+      },
+      {
+        "t": "I genuinely don't know what they think I want",
+        "s": {
+          "aware": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "p_story1",
+    "track": "parent",
+    "type": "projective",
+    "mirror": "story1",
+    "stems": [
+      "{teenname} opens the Class 10 result and it is much better than expected. The first thing the parents feel is…",
+      "A student in {city} gets a result far above what anyone predicted. What goes through the parents' heads first?",
+      "Finish the story: the marks were brilliant, and the parents thought…"
+    ],
+    "opts": [
+      {
+        "t": "Relief: the doors are open now",
+        "s": {
+          "open": 1
+        }
+      },
+      {
+        "t": "Now science is possible; we should push for it",
+        "s": {
+          "rigid": 2,
+          "childled": -1
+        },
+        "fear": "standing"
+      },
+      {
+        "t": "Pride, and wanting to tell everyone",
+        "fear": "standing",
+        "s": {}
+      },
+      {
+        "t": "Let's ask what they want to do with it",
+        "s": {
+          "childled": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "p_story2",
+    "track": "parent",
+    "type": "projective",
+    "mirror": "story2",
+    "stems": [
+      "{teenname} tells the family at dinner about wanting to be {career}. What happens next in your house?",
+      "Your child announces an unexpected career plan at {moment}. Your next line would be…",
+      "Finish the scene: 'I want to be {career}', said your child. And you said…"
+    ],
+    "opts": [
+      {
+        "t": "Real questions; I'd want to understand it",
+        "s": {
+          "childled": 1,
+          "pressure": -1
+        }
+      },
+      {
+        "t": "'We'll see', and change the subject for now",
+        "s": {
+          "pressure": 1,
+          "childled": -1
+        }
+      },
+      {
+        "t": "The reasons it won't work, for their own good",
+        "s": {
+          "rigid": 2,
+          "pressure": 2
+        }
+      },
+      {
+        "t": "Support out loud, worry in private",
+        "s": {
+          "pressure": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "p_budget",
+    "core": true,
+    "track": "parent",
+    "type": "open",
+    "stems": [
+      "Roughly, what can the family set aside for education after Class 12, all in?",
+      "If the first choice cost a lot, which band would still be possible?",
+      "What is the realistic education budget after Class 12, all in?"
+    ],
+    "opts": [
+      {
+        "t": "Up to about ₹5 lakh in total",
+        "con": "budget band: up to ₹5 L",
+        "s": {}
+      },
+      {
+        "t": "₹5–15 lakh",
+        "con": "budget band: ₹5–15 L",
+        "s": {}
+      },
+      {
+        "t": "₹15–40 lakh, including a loan if needed",
+        "con": "budget band: ₹15–40 L",
+        "s": {}
+      },
+      {
+        "t": "Above ₹40 lakh; cost is not the constraint",
+        "con": "budget band: ₹40 L+",
+        "s": {}
+      }
+    ]
+  },
+  {
+    "id": "p_geo",
+    "core": true,
+    "track": "parent",
+    "type": "open",
+    "stems": [
+      "Where would you be comfortable with your child studying after Class 12?",
+      "If the best course were far away, how far would the family accept?",
+      "Which of these is closest to the family's view on distance?"
+    ],
+    "opts": [
+      {
+        "t": "Here in our city; we'd want them home",
+        "con": "geography: home city only",
+        "s": {}
+      },
+      {
+        "t": "Anywhere in the state",
+        "con": "geography: within state",
+        "s": {}
+      },
+      {
+        "t": "Anywhere in India",
+        "con": "geography: anywhere in India",
+        "s": {}
+      },
+      {
+        "t": "Abroad is fine if it is right",
+        "con": "geography: abroad possible",
+        "s": {}
+      }
+    ]
+  },
+  {
+    "id": "p_safety",
+    "track": "parent",
+    "type": "reflective",
+    "stems": [
+      "If your child's best option meant living in another city on their own at 18, what is your first thought?",
+      "Think of your child in a hostel far from home. What comes to mind first?",
+      "How much does your child's safety, away from home, shape the plan?"
+    ],
+    "opts": [
+      {
+        "t": "They would manage; it's part of growing up",
+        "s": {
+          "open": 1
+        }
+      },
+      {
+        "t": "Fine, if the place and the hostel are known to be safe",
+        "s": {},
+        "fear": "safety",
+        "con": "geography: safety conditions apply"
+      },
+      {
+        "t": "Not at 18; too much can go wrong far from home",
+        "s": {},
+        "fear": "safety",
+        "con": "geography: home city only (safety)"
+      },
+      {
+        "t": "We haven't faced that question yet",
+        "s": {
+          "aware": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "p_timeline",
+    "core": true,
+    "track": "parent",
+    "type": "open",
+    "stems": [
+      "By when do you expect your child to be earning?",
+      "How long can the family support study before income is needed?",
+      "Which timeline fits the family's situation?"
+    ],
+    "opts": [
+      {
+        "t": "Straight after graduation; it matters",
+        "con": "timeline: earning by 21–22",
+        "s": {},
+        "fear": "financial"
+      },
+      {
+        "t": "A master's or professional course is fine; mid-twenties",
+        "con": "timeline: earning by 24–25",
+        "s": {}
+      },
+      {
+        "t": "As long as it takes to get it right",
+        "con": "timeline: open",
+        "s": {
+          "open": 1
+        }
+      },
+      {
+        "t": "We haven't thought about it in those terms",
+        "con": "timeline: undiscussed",
+        "s": {
+          "aware": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "p_profession",
+    "track": "parent",
+    "type": "reflective",
+    "stems": [
+      "How much does it matter that your child follows a profession already in the family?",
+      "If your child chose something nobody in the family has done, how would that sit?",
+      "Is there a family line of work your child is expected to continue?"
+    ],
+    "opts": [
+      {
+        "t": "It matters; there is a practice or business to continue",
+        "con": "family profession: expected to continue",
+        "s": {
+          "rigid": 2,
+          "childled": -1
+        }
+      },
+      {
+        "t": "We'd prefer it, but we'd accept otherwise",
+        "con": "family profession: preferred",
+        "s": {
+          "rigid": 1
+        }
+      },
+      {
+        "t": "No preference; it's their life",
+        "s": {
+          "childled": 1,
+          "open": 1
+        }
+      },
+      {
+        "t": "We'd rather they did something different from us",
+        "s": {
+          "open": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "p_compare",
+    "track": "parent",
+    "type": "circular",
+    "mirror": "compare",
+    "stems": [
+      "When a relative compares your child with a cousin at {moment}, what do you actually do?",
+      "How does your family handle comparisons with other children?",
+      "After a relative asks 'and what will they do?', what happens on the way home?"
+    ],
+    "opts": [
+      {
+        "t": "Defend my child, and mean it",
+        "s": {
+          "pressure": -2
+        }
+      },
+      {
+        "t": "Laugh it off, but it stays with me",
+        "s": {
+          "pressure": 1
+        },
+        "fear": "standing"
+      },
+      {
+        "t": "Quietly agree; the relative has a point",
+        "s": {
+          "pressure": 2,
+          "rigid": 1
+        },
+        "fear": "standing"
+      },
+      {
+        "t": "Nobody compares; it's not that kind of family",
+        "s": {
+          "pressure": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "p_role_work",
+    "dyn": true,
+    "track": "parent",
+    "type": "reflective",
+    "stems": [
+      "Would you want your child to have the working life you have?",
+      "If your child ended up with your job and your hours, how would that sit?",
+      "Is your own working life the one you would choose for them?"
+    ],
+    "opts": [
+      {
+        "t": "Yes, mostly; it has served us well",
+        "s": {
+          "pressure": 0
+        }
+      },
+      {
+        "t": "The income, yes; the hours and the stress, no",
+        "s": {
+          "open": 1
+        },
+        "fear": "financial"
+      },
+      {
+        "t": "No; I'd want them freer than I have been",
+        "s": {
+          "open": 2,
+          "childled": 1
+        },
+        "fear": "regret"
+      },
+      {
+        "t": "I hadn't thought of it that way",
+        "s": {
+          "aware": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "p_role_home",
+    "dyn": true,
+    "track": "parent",
+    "type": "reflective",
+    "stems": [
+      "If you had chosen a career for yourself at sixteen, what would it have been?",
+      "Looking back, what would you have done with your own working life, given the choice?",
+      "What did you want to be before the household became your work?"
+    ],
+    "opts": [
+      {
+        "t": "Something close to what I'm hoping my child does",
+        "s": {
+          "rigid": 1
+        },
+        "fear": "regret",
+        "con": "parent's unfulfilled ambition"
+      },
+      {
+        "t": "Something creative or independent that nobody suggested to me",
+        "s": {
+          "open": 1
+        },
+        "fear": "regret"
+      },
+      {
+        "t": "I'm content with the path I took",
+        "s": {
+          "pressure": -1
+        }
+      },
+      {
+        "t": "I was never asked; I want my child to be asked",
+        "s": {
+          "childled": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "p_role_biz",
+    "dyn": true,
+    "track": "parent",
+    "type": "reflective",
+    "stems": [
+      "Does the business or practice need your child to continue it?",
+      "When you picture the business in fifteen years, is your child in it?",
+      "How much of the plan for the business rests on your child?"
+    ],
+    "opts": [
+      {
+        "t": "Yes; it would be hard to keep it going otherwise",
+        "s": {
+          "rigid": 2,
+          "childled": -1
+        },
+        "con": "family profession: expected to continue"
+      },
+      {
+        "t": "We'd like it, but we'd sell or hire if not",
+        "s": {
+          "rigid": 1
+        }
+      },
+      {
+        "t": "No; it is ours, not theirs",
+        "s": {
+          "childled": 1,
+          "open": 1
+        }
+      },
+      {
+        "t": "We've avoided the conversation",
+        "s": {
+          "aware": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "p_role_away",
+    "dyn": true,
+    "track": "parent",
+    "type": "reflective",
+    "stems": [
+      "Being away for long stretches, how do you keep up with what your child is thinking?",
+      "When you are away, who carries the career conversation at home?",
+      "How much of your picture of your child comes from calls rather than days together?"
+    ],
+    "opts": [
+      {
+        "t": "We talk often and openly; distance hasn't changed that",
+        "s": {
+          "aware": 1
+        }
+      },
+      {
+        "t": "Mostly through the other parent",
+        "s": {
+          "aware": -1
+        }
+      },
+      {
+        "t": "I get the headlines; the detail I miss",
+        "s": {
+          "aware": -1
+        }
+      },
+      {
+        "t": "I decide the big things when I'm home",
+        "s": {
+          "childled": -1,
+          "rigid": 1,
+          "aware": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "t_depth",
+    "dyn": true,
+    "track": "teen",
+    "type": "depth",
+    "stems": [
+      "You leaned toward {sector}. Which is closest to what you actually know about it?",
+      "Take {sector}. How well do you know it, really?",
+      "About {sector}: which of these is true for you today?"
+    ],
+    "opts": [
+      {
+        "t": "I know someone who does it and I've asked them what it's like",
+        "s": {
+          "ground": 2
+        }
+      },
+      {
+        "t": "I've tried a piece of it myself",
+        "s": {
+          "ground": 2,
+          "efficacy": 1
+        }
+      },
+      {
+        "t": "I know the route and roughly what it costs",
+        "s": {
+          "ground": 1
+        }
+      },
+      {
+        "t": "I like the idea of it; I haven't looked closely",
+        "s": {
+          "ground": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "t_inner",
+    "dyn": true,
+    "track": "teen",
+    "type": "depth",
+    "stems": [
+      "When you picture yourself in {sector}, what is the picture really about?",
+      "Finish the sentence: the best thing about being in {sector} would be…",
+      "In the daydream about {sector}, which moment keeps coming back?"
+    ],
+    "opts": [
+      {
+        "t": "Being somewhere the pressure at home can't reach",
+        "s": {
+          "pressure": 2,
+          "voice": 0
+        }
+      },
+      {
+        "t": "Being seen as someone who made it",
+        "driver": "standing",
+        "s": {}
+      },
+      {
+        "t": "Making something with my own hands or mind",
+        "driver": "mastery",
+        "s": {
+          "voice": 1
+        }
+      },
+      {
+        "t": "Being around people who are like me",
+        "driver": "belonging",
+        "s": {}
+      }
+    ]
+  },
+  {
+    "id": "t_sure",
+    "dyn": true,
+    "track": "teen",
+    "type": "depth",
+    "stems": [
+      "What would it take for you to be sure about {sector}?",
+      "Before committing to {sector}, what is the one thing you'd want?",
+      "What would turn {sector} from likely into certain for you?"
+    ],
+    "opts": [
+      {
+        "t": "A week shadowing someone who does it",
+        "s": {
+          "clarity": 1,
+          "ground": 1
+        }
+      },
+      {
+        "t": "One honest conversation with my parents about what it costs",
+        "s": {
+          "clarity": 1,
+          "voice": 1
+        }
+      },
+      {
+        "t": "A trial project or short course",
+        "s": {
+          "clarity": 1,
+          "efficacy": 1
+        }
+      },
+      {
+        "t": "Nothing; I'm already sure",
+        "s": {
+          "clarity": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "p_depth",
+    "dyn": true,
+    "track": "parent",
+    "type": "depth",
+    "stems": [
+      "You see {sector} for your child. What do you know about it today?",
+      "About {sector}: which is closest to what you actually know?",
+      "Take {sector}. How well do you know it, as a path?"
+    ],
+    "opts": [
+      {
+        "t": "The route, the cost and what it pays in the first five years",
+        "s": {
+          "ground": 2
+        }
+      },
+      {
+        "t": "Someone in the family or our circle does it",
+        "s": {
+          "ground": 1
+        }
+      },
+      {
+        "t": "Mostly what I've read or heard",
+        "s": {
+          "ground": -1
+        }
+      },
+      {
+        "t": "I know it is respected and safe; the details can come later",
+        "s": {
+          "ground": -2
+        },
+        "fear": "standing"
+      }
+    ]
+  },
+  {
+    "id": "p_inner",
+    "dyn": true,
+    "track": "parent",
+    "type": "depth",
+    "stems": [
+      "When you picture your child in {sector}, what is the picture really about?",
+      "Finish the sentence: if my child were in {sector}, the best part for me would be…",
+      "In the picture of your child in {sector}, which moment keeps coming back?"
+    ],
+    "opts": [
+      {
+        "t": "Knowing they will never have to worry about money",
+        "fear": "financial",
+        "driver": "money",
+        "s": {}
+      },
+      {
+        "t": "Being able to tell relatives, and seeing them impressed",
+        "fear": "standing",
+        "driver": "standing",
+        "s": {}
+      },
+      {
+        "t": "Seeing them absorbed in work they love",
+        "driver": "meaning",
+        "s": {
+          "childled": 1,
+          "open": 1
+        }
+      },
+      {
+        "t": "Them having what I didn't get the chance to have",
+        "fear": "regret",
+        "s": {},
+        "con": "parent's unfulfilled ambition"
+      }
+    ]
+  }
+]

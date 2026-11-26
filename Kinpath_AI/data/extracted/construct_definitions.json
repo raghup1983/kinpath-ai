@@ -1,0 +1,72 @@
+{
+  "teen": {
+    "voice": [
+      "Borrowed future",
+      "Own voice"
+    ],
+    "explore": [
+      "Security",
+      "Exploration"
+    ],
+    "pressure": [
+      "Low pressure",
+      "High pressure"
+    ],
+    "efficacy": [
+      "Doubts self",
+      "Believes in self"
+    ],
+    "body": [
+      "Running on empty",
+      "Rested and active"
+    ],
+    "clarity": [
+      "Future is foggy",
+      "Future is clear"
+    ],
+    "ground": [
+      "Hypothetical",
+      "Grounded"
+    ]
+  },
+  "parent": {
+    "childled": [
+      "Parent-led",
+      "Child-led"
+    ],
+    "rigid": [
+      "Flexible expectation",
+      "Rigid expectation"
+    ],
+    "aware": [
+      "Guessing at inner world",
+      "Sees inner world"
+    ],
+    "open": [
+      "Standard paths only",
+      "Open to other paths"
+    ],
+    "pressure": [
+      "Low pressure sent",
+      "High pressure sent"
+    ],
+    "ground": [
+      "Hypothetical",
+      "Grounded"
+    ]
+  },
+  "awareness_mirrors": [
+    "worry",
+    "bestat",
+    "table",
+    "parentview",
+    "story1",
+    "story2"
+  ],
+  "budget_bands_lakh": {
+    "budget band: up to ₹5 L": 5,
+    "budget band: ₹5–15 L": 15,
+    "budget band: ₹15–40 L": 40,
+    "budget band: ₹40 L+": 999
+  }
+}

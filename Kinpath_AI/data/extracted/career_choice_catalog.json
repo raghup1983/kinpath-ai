@@ -1,0 +1,92 @@
+{
+  "Health": [
+    "Doctor (MBBS)",
+    "Dentist",
+    "Nurse",
+    "Physiotherapist",
+    "Pharmacist",
+    "Psychologist / counsellor",
+    "Veterinarian",
+    "Nutritionist",
+    "Lab technologist",
+    "Public health"
+  ],
+  "Engineering & technology": [
+    "Software engineer",
+    "Data scientist / AI",
+    "Mechanical engineer",
+    "Civil engineer",
+    "Electrical / electronics",
+    "Cybersecurity",
+    "Robotics / mechatronics",
+    "Game developer",
+    "Biotech engineer"
+  ],
+  "Business & finance": [
+    "Chartered accountant",
+    "Investment banking / finance",
+    "Entrepreneur / family business",
+    "Marketing / brand",
+    "Management (MBA)",
+    "Economist",
+    "Stock markets / analyst",
+    "Supply chain / operations",
+    "Real estate"
+  ],
+  "Law & governance": [
+    "Lawyer",
+    "Judge / judiciary",
+    "IAS / IPS / civil services",
+    "Policy / NGO",
+    "Diplomat / foreign service",
+    "Company secretary"
+  ],
+  "Creative & design": [
+    "Product / UX designer",
+    "Fashion designer",
+    "Architect",
+    "Film / video maker",
+    "Photographer",
+    "Animator / VFX",
+    "Writer / journalist",
+    "Interior designer",
+    "Musician / performer",
+    "Fine artist"
+  ],
+  "Science & research": [
+    "Research scientist",
+    "Space / astronomy",
+    "Environmental scientist",
+    "Mathematician / statistician",
+    "Marine / wildlife biologist"
+  ],
+  "Education & social care": [
+    "Teacher / professor",
+    "Special educator",
+    "Social worker",
+    "Early-childhood educator",
+    "Sports coach"
+  ],
+  "Services & hospitality": [
+    "Chef / culinary",
+    "Hotel management",
+    "Travel / tourism",
+    "Event management",
+    "Aviation cabin crew"
+  ],
+  "Defence & aviation": [
+    "Army / Navy / Air Force officer",
+    "Commercial pilot",
+    "Merchant navy",
+    "Air traffic / aerospace ops"
+  ],
+  "Skilled trades & new work": [
+    "Electrician / technician",
+    "Automobile / EV technician",
+    "Agriculture / agri-business",
+    "Content creator / streamer",
+    "Esports / gaming pro",
+    "Fitness / sports professional",
+    "Beauty / wellness"
+  ]
+}

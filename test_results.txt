@@ -1,0 +1,59 @@
+{
+  "health_ready": true,
+  "web_home": true,
+  "static_assets": true,
+  "assessment_counts": true,
+  "assessment_no_unresolved_template": true,
+  "assessment_no_scoring_tags": true,
+  "demo_matches_stage6": true,
+  "model_comparisons": true,
+  "consent_gate": true,
+  "strict_index": true,
+  "duplicate_answer": true,
+  "unknown_question": true,
+  "unknown_preference": true,
+  "single_caregiver": true,
+  "insufficient_answers": true,
+  "wellbeing_gate": true,
+  "budget_gate": true,
+  "no_private_fields": true,
+  "no_cache": true,
+  "cross_origin_rejected": true,
+  "size_limit": true,
+  "content_type": true,
+  "invalid_json": true,
+  "repeatable": true,
+  "openapi": true
+}
+All 25 HTTP integration checks passed.
+{
+  "five_scenarios": true,
+  "unknown_scenario": true,
+  "baseline_fixture_unchanged": true,
+  "original_api_unchanged": true,
+  "baseline_scores": true,
+  "candidate_fit_alignment": true,
+  "individual_score_bounds": true,
+  "both_caregiver_scores": true,
+  "aggregate_counts": true,
+  "gap_totals_match": true,
+  "parent_difference_count": true,
+  "career_shift": true,
+  "single_caregiver": true,
+  "budget_candidates": true,
+  "wellbeing_gate": true,
+  "consent_gate": true,
+  "insufficient_gate": true,
+  "aggregate_only": true,
+  "repeatable": true,
+  "no_cache": true,
+  "invalid_payload": true,
+  "cross_origin_rejected": true
+}
+baseline provisional_shortlist [('Software engineering (B.Tech CS)', 0.8291), ('Data science and analytics', 0.7973), ('Core engineering (mechanical, civil, electrical)', 0.7852)]
+career_shift provisional_shortlist [('Chartered accountancy', 0.8136), ('Software engineering (B.Tech CS)', 0.793), ('Core engineering (mechanical, civil, electrical)', 0.7852)]
+single_caregiver provisional_shortlist [('Software engineering (B.Tech CS)', 0.8867), ('Data science and analytics', 0.8522), ('Chartered accountancy', 0.8247)]
+limited_budget provisional_shortlist [('Chartered accountancy', 0.7741), ('Skilled trades and technical diploma', 0.7059), ('Civil services route (BA then UPSC)', 0.5854)]
+wellbeing human_review_required []
+All 22 dashboard checks passed.
+JavaScript syntax check passed. Browser navigation blocked by local testing policy; manual acceptance pending.

@@ -1,0 +1,11 @@
+query,expected_id,retrieved_ids,top1_correct,hit_at_3
+engineering BTech JEE entrance,NTA-JEE,NTA-JEE;NTA-ARCH;NTA-NEET,True,True
+data science qualifier mathematics,IITM-DS,IITM-DS,True,True
+MBBS NEET medical entrance,NTA-NEET,NTA-NEET,True,True
+chartered accountancy foundation,ICAI-CA,ICAI-CA,True,True
+CLAT law eligibility,CLAT-UG,CLAT-UG,True,True
+UPSC civil services degree,UPSC-CSE,UPSC-CSE;NTA-JEE,True,True
+hotel hospitality administration,NCHM-HHA,NCHM-HHA,True,True
+NDA naval academy,UPSC-NDA,UPSC-NDA,True,True
+ITI vocational trades,DGT-CTS,DGT-CTS,True,True
+architecture BArch paper,NTA-ARCH,NTA-ARCH,True,True

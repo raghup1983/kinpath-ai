@@ -1,0 +1,32 @@
+{
+  "source": "Kinpath Family Intake (1).html",
+  "source_sha256": "3cb80d49569d65920e274edb0bb121f71fd39eb7b9e3aacb58fe683499ae93a2",
+  "question_definitions": 47,
+  "answer_options": 188,
+  "mirrored_pairs": 13,
+  "scored_career_paths": 24,
+  "career_choice_labels": 70,
+  "checks": {
+    "expected_question_count": true,
+    "unique_question_ids": true,
+    "valid_tracks": true,
+    "expected_option_count": true,
+    "four_options_per_definition": true,
+    "unique_option_keys": true,
+    "mirror_pairs_complete": true,
+    "valid_score_tags": true,
+    "score_weights_in_range": true,
+    "expected_pathway_count": true,
+    "unique_pathways": true,
+    "nonnegative_cost_and_years": true,
+    "five_driver_fields": true
+  },
+  "training_status": "No observed labelled family dataset supplied; no model trained.",
+  "limitations": [
+    "Prototype career costs and ratings are unverified.",
+    "Formal review refers to an older 58-item bank; current source has 47 definitions.",
+    "Enforce at least three answered items per scored dimension; preserve unknowns.",
+    "Wellbeing is a counsellor escalation signal, never a ranking feature.",
+    "Exclude gender from model scoring; use constraints separately from psychometric constructs."
+  ]
+}

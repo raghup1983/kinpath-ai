@@ -1,0 +1,13 @@
+{
+  "three_candidates": true,
+  "training_only_selection": true,
+  "all_classes_predicted_valid": true,
+  "test_predictions_complete": true,
+  "grouped_predictions_complete": true,
+  "confusion_matrix_total": true,
+  "reload_predictions_match": true,
+  "separate_parents": true,
+  "four_ready_pairs": true,
+  "unanswered_not_predicted": true,
+  "model_metadata_exists": true
+}

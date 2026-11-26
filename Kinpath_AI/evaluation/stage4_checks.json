@@ -1,0 +1,19 @@
+{
+  "all_24_ranked": true,
+  "shortlist_two_or_three_or_fewer_if_blocked": true,
+  "all_scores_bounded": true,
+  "minimum_three_items": true,
+  "consent_gate": true,
+  "insufficient_answers_gate": true,
+  "wellbeing_ranking_invariance": true,
+  "wellbeing_escalation": true,
+  "gender_invariance": true,
+  "budget_screen": true,
+  "single_parent_supported": true,
+  "separate_parent_scores": true,
+  "invalid_option_rejected": true,
+  "deterministic": true,
+  "integrated_gaps_complete": true,
+  "blocked_not_in_shortlist": true,
+  "json_serializable": true
+}

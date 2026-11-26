@@ -1,0 +1,46 @@
+{
+  "Health": [
+    "Medicine (MBBS)",
+    "Physiotherapy and sports science",
+    "Pharmacy",
+    "Nursing and allied health",
+    "Psychology and counselling"
+  ],
+  "Engineering & technology": [
+    "Software engineering (B.Tech CS)",
+    "Core engineering (mechanical, civil, electrical)",
+    "Data science and analytics"
+  ],
+  "Business & finance": [
+    "Chartered accountancy",
+    "Business and management (BBA/BCom then MBA)",
+    "Entrepreneurship (via commerce or any degree)",
+    "Economics and finance (BA/BSc Eco to finance)"
+  ],
+  "Law & governance": [
+    "Law (5-year integrated)",
+    "Civil services route (BA then UPSC)"
+  ],
+  "Creative & design": [
+    "Design (product, communication, fashion)",
+    "Architecture",
+    "Media, journalism and content",
+    "Fine or performing arts"
+  ],
+  "Science & research": [
+    "Research science (BSc to PhD)"
+  ],
+  "Education & social care": [
+    "Teaching and education"
+  ],
+  "Services & hospitality": [
+    "Hospitality and culinary"
+  ],
+  "Defence & aviation": [
+    "Defence (NDA / officer entry)",
+    "Commercial pilot"
+  ],
+  "Skilled trades": [
+    "Skilled trades and technical diploma"
+  ]
+}

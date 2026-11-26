@@ -1,0 +1,21 @@
+{
+  "standalone_status": true,
+  "same_stage5_report": true,
+  "three_candidates": true,
+  "model_used": true,
+  "rule_authority": true,
+  "consent_before_response_parsing": true,
+  "consent_no_candidates": true,
+  "sparse_gate": true,
+  "wellbeing_gate": true,
+  "single_parent": true,
+  "invalid_answer_rejected": true,
+  "duplicate_answer_rejected": true,
+  "budget_screen": true,
+  "gender_invariance": true,
+  "private_metadata_ignored": true,
+  "deterministic": true,
+  "known_citations": true,
+  "cli_roundtrip": true,
+  "json_serialization": true
+}

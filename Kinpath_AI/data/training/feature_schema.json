@@ -1,0 +1,69 @@
+{
+  "features": [
+    "mirror_id",
+    "teen_option_index",
+    "parent_option_index",
+    "same_option",
+    "teen_driver",
+    "parent_driver",
+    "both_drivers_present",
+    "drivers_match",
+    "teen_constraint_present",
+    "parent_constraint_present"
+  ],
+  "categorical_features": [
+    "mirror_id",
+    "teen_driver",
+    "parent_driver"
+  ],
+  "numeric_features": [
+    "teen_option_index",
+    "parent_option_index",
+    "same_option",
+    "both_drivers_present",
+    "drivers_match",
+    "teen_constraint_present",
+    "parent_constraint_present"
+  ],
+  "target": "gap_label",
+  "classes": [
+    "aligned",
+    "information",
+    "constraint",
+    "values"
+  ],
+  "seed": 42,
+  "label_source": "prototype_html_rule",
+  "source_sha256": "3cb80d49569d65920e274edb0bb121f71fd39eb7b9e3aacb58fe683499ae93a2",
+  "counts": {
+    "aligned": 48,
+    "information": 99,
+    "constraint": 16,
+    "values": 45
+  },
+  "train_rows": 166,
+  "test_rows": 42,
+  "checks": {
+    "all_208_combinations": true,
+    "unique_case_ids": true,
+    "unique_pair_combinations": true,
+    "all_four_classes": true,
+    "no_missing_features": true,
+    "no_observed_family_claim": true,
+    "no_split_overlap": true,
+    "complete_split": true,
+    "classes_in_both_partitions": true,
+    "group_folds_disjoint": true,
+    "no_label_or_metadata_features": true,
+    "separate_parent_features": true,
+    "parent_specific_teen_answers_preserved": true,
+    "unanswered_not_imputed": true,
+    "single_parent_supported": true
+  },
+  "limitations": [
+    "No observed family data or independently labelled cases.",
+    "Metrics measure rule approximation only.",
+    "Index alignment and constraint semantics require expert review.",
+    "No production recommendation or safety validation."
+  ]
+}

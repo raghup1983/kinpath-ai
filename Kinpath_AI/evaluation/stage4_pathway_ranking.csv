@@ -1,0 +1,25 @@
+career,stream,cost_lakh_inr,teen_fit,mother_fit,father_fit,common_ground_score,status
+Software engineering (B.Tech CS),Science PCM,12,0.9158,0.8594,0.7337,0.8291,provisional_candidate
+Data science and analytics,Science PCM or Commerce with maths,8,0.8722,0.8332,0.7063,0.7973,provisional_candidate
+"Core engineering (mechanical, civil, electrical)",Science PCM,10,0.8021,0.7934,0.7614,0.7852,provisional_candidate
+Chartered accountancy,Commerce,3,0.7412,0.9294,0.6895,0.7741,provisional_candidate
+Economics and finance (BA/BSc Eco to finance),Commerce or Humanities with maths,10,0.692,0.8294,0.6623,0.721,provisional_candidate
+Pharmacy,Science PCB or PCM,6,0.5839,0.8502,0.761,0.7138,provisional_candidate
+Skilled trades and technical diploma,Diploma after Class 10 or Science,2,0.7041,0.7174,0.6965,0.7059,provisional_candidate
+Business and management (BBA/BCom then MBA),Commerce,15,0.6803,0.8153,0.6177,0.6952,provisional_candidate
+Entrepreneurship (via commerce or any degree),Commerce or Any,6,0.7651,0.6755,0.6459,0.692,provisional_candidate
+Law (5-year integrated),Humanities or Commerce,12,0.6002,0.7371,0.7102,0.6771,provisional_candidate
+"Design (product, communication, fashion)",Any; portfolio matters,14,0.7841,0.535,0.7531,0.6708,provisional_candidate
+Medicine (MBBS),Science PCB,25,0.5918,0.7208,0.71,0.6688,blocked_or_needs_alternative
+Architecture,Science PCM,12,0.6375,0.6187,0.7654,0.668,provisional_candidate
+Commercial pilot,Science PCM,60,0.7082,0.6271,0.6089,0.6453,blocked_or_needs_alternative
+Physiotherapy and sports science,Science PCB,6,0.6375,0.6025,0.7015,0.6446,provisional_candidate
+Hospitality and culinary,Any,8,0.8212,0.4847,0.6349,0.6178,provisional_candidate
+Research science (BSc to PhD),Science PCM or PCB,4,0.6603,0.4556,0.7461,0.5941,blocked_or_needs_alternative
+Civil services route (BA then UPSC),Humanities,5,0.5333,0.5694,0.6698,0.5854,provisional_candidate
+Psychology and counselling,Humanities or Science,8,0.6683,0.4824,0.6165,0.5779,provisional_candidate
+Defence (NDA / officer entry),Science PCM preferred,1,0.4998,0.6217,0.6232,0.5754,provisional_candidate
+Teaching and education,Any,4,0.4349,0.672,0.6808,0.5708,provisional_candidate
+"Media, journalism and content",Humanities,8,0.6886,0.4341,0.6649,0.5704,provisional_candidate
+Nursing and allied health,Science PCB,4,0.4349,0.6291,0.6486,0.5524,provisional_candidate
+Fine or performing arts,Any,6,0.6779,0.3657,0.7286,0.5374,provisional_candidate

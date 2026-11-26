@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: kinpath-capstone
+    runtime: docker
+    plan: starter
+    healthCheckPath: /healthz
+    envVars:
+      - key: DEMO_USER
+        value: reviewer
+      - key: DEMO_PASSWORD
+        sync: false

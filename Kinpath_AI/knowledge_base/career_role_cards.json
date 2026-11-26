@@ -1,0 +1,312 @@
+[
+  {
+    "id": "ROLE-01",
+    "career": "Medicine (MBBS)",
+    "stream_prototype": "Science PCB",
+    "cost_lakh_inr_prototype": 25,
+    "duration_years_prototype": 6,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [
+      "NTA-NEET"
+    ],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-02",
+    "career": "Software engineering (B.Tech CS)",
+    "stream_prototype": "Science PCM",
+    "cost_lakh_inr_prototype": 12,
+    "duration_years_prototype": 4,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [
+      "NTA-JEE"
+    ],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-03",
+    "career": "Core engineering (mechanical, civil, electrical)",
+    "stream_prototype": "Science PCM",
+    "cost_lakh_inr_prototype": 10,
+    "duration_years_prototype": 4,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [
+      "NTA-JEE"
+    ],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-04",
+    "career": "Chartered accountancy",
+    "stream_prototype": "Commerce",
+    "cost_lakh_inr_prototype": 3,
+    "duration_years_prototype": 5,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [
+      "ICAI-CA"
+    ],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-05",
+    "career": "Business and management (BBA/BCom then MBA)",
+    "stream_prototype": "Commerce",
+    "cost_lakh_inr_prototype": 15,
+    "duration_years_prototype": 5,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-06",
+    "career": "Law (5-year integrated)",
+    "stream_prototype": "Humanities or Commerce",
+    "cost_lakh_inr_prototype": 12,
+    "duration_years_prototype": 5,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [
+      "CLAT-UG"
+    ],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-07",
+    "career": "Design (product, communication, fashion)",
+    "stream_prototype": "Any; portfolio matters",
+    "cost_lakh_inr_prototype": 14,
+    "duration_years_prototype": 4,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-08",
+    "career": "Architecture",
+    "stream_prototype": "Science PCM",
+    "cost_lakh_inr_prototype": 12,
+    "duration_years_prototype": 5,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [
+      "NTA-ARCH"
+    ],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-09",
+    "career": "Data science and analytics",
+    "stream_prototype": "Science PCM or Commerce with maths",
+    "cost_lakh_inr_prototype": 8,
+    "duration_years_prototype": 4,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [
+      "IITM-DS"
+    ],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-10",
+    "career": "Research science (BSc to PhD)",
+    "stream_prototype": "Science PCM or PCB",
+    "cost_lakh_inr_prototype": 4,
+    "duration_years_prototype": 8,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-11",
+    "career": "Civil services route (BA then UPSC)",
+    "stream_prototype": "Humanities",
+    "cost_lakh_inr_prototype": 5,
+    "duration_years_prototype": 6,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [
+      "UPSC-CSE"
+    ],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-12",
+    "career": "Psychology and counselling",
+    "stream_prototype": "Humanities or Science",
+    "cost_lakh_inr_prototype": 8,
+    "duration_years_prototype": 5,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-13",
+    "career": "Teaching and education",
+    "stream_prototype": "Any",
+    "cost_lakh_inr_prototype": 4,
+    "duration_years_prototype": 4,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-14",
+    "career": "Entrepreneurship (via commerce or any degree)",
+    "stream_prototype": "Commerce or Any",
+    "cost_lakh_inr_prototype": 6,
+    "duration_years_prototype": 3,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-15",
+    "career": "Hospitality and culinary",
+    "stream_prototype": "Any",
+    "cost_lakh_inr_prototype": 8,
+    "duration_years_prototype": 3,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [
+      "NCHM-HHA"
+    ],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-16",
+    "career": "Defence (NDA / officer entry)",
+    "stream_prototype": "Science PCM preferred",
+    "cost_lakh_inr_prototype": 1,
+    "duration_years_prototype": 3,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [
+      "UPSC-NDA"
+    ],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-17",
+    "career": "Media, journalism and content",
+    "stream_prototype": "Humanities",
+    "cost_lakh_inr_prototype": 8,
+    "duration_years_prototype": 3,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-18",
+    "career": "Physiotherapy and sports science",
+    "stream_prototype": "Science PCB",
+    "cost_lakh_inr_prototype": 6,
+    "duration_years_prototype": 4,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-19",
+    "career": "Pharmacy",
+    "stream_prototype": "Science PCB or PCM",
+    "cost_lakh_inr_prototype": 6,
+    "duration_years_prototype": 4,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-20",
+    "career": "Nursing and allied health",
+    "stream_prototype": "Science PCB",
+    "cost_lakh_inr_prototype": 4,
+    "duration_years_prototype": 4,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-21",
+    "career": "Commercial pilot",
+    "stream_prototype": "Science PCM",
+    "cost_lakh_inr_prototype": 60,
+    "duration_years_prototype": 3,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-22",
+    "career": "Fine or performing arts",
+    "stream_prototype": "Any",
+    "cost_lakh_inr_prototype": 6,
+    "duration_years_prototype": 5,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-23",
+    "career": "Economics and finance (BA/BSc Eco to finance)",
+    "stream_prototype": "Commerce or Humanities with maths",
+    "cost_lakh_inr_prototype": 10,
+    "duration_years_prototype": 4,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  },
+  {
+    "id": "ROLE-24",
+    "career": "Skilled trades and technical diploma",
+    "stream_prototype": "Diploma after Class 10 or Science",
+    "cost_lakh_inr_prototype": 2,
+    "duration_years_prototype": 2,
+    "attributes_status": "unverified prototype",
+    "route_evidence_ids": [
+      "DGT-CTS"
+    ],
+    "salary_status": "not verified",
+    "demand_status": "not verified",
+    "role_specific_ai_impact_status": "not verified"
+  }
+]

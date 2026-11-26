@@ -1,0 +1,14 @@
+mirror_id,teen_question_id,parent_question_id,awareness_mirror
+bestat,t_bestat,p_bestat,True
+compare,t_compare,p_compare,False
+parentview,t_parentview,p_childwants,True
+risk,t_risk,p_risk,False
+story1,t_story1,p_story1,True
+story2,t_story2,p_story2,True
+success,t_success,p_success,False
+table,t_table,p_table,True
+tenyears,t_tenyears,p_tenyears,False
+unsaid,t_unsaid,p_unsaid,False
+weather,t_weather,p_weather,False
+whodecides,t_whodecides,p_whodecides,False
+worry,t_worry,p_worry,True

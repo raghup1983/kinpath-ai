@@ -1,0 +1,25 @@
+id,career,stream_prototype,cost_lakh_inr_prototype,duration_years_prototype,attributes_status,route_evidence_ids,salary_status,demand_status,role_specific_ai_impact_status
+ROLE-01,Medicine (MBBS),Science PCB,25,6,unverified prototype,['NTA-NEET'],not verified,not verified,not verified
+ROLE-02,Software engineering (B.Tech CS),Science PCM,12,4,unverified prototype,['NTA-JEE'],not verified,not verified,not verified
+ROLE-03,"Core engineering (mechanical, civil, electrical)",Science PCM,10,4,unverified prototype,['NTA-JEE'],not verified,not verified,not verified
+ROLE-04,Chartered accountancy,Commerce,3,5,unverified prototype,['ICAI-CA'],not verified,not verified,not verified
+ROLE-05,Business and management (BBA/BCom then MBA),Commerce,15,5,unverified prototype,[],not verified,not verified,not verified
+ROLE-06,Law (5-year integrated),Humanities or Commerce,12,5,unverified prototype,['CLAT-UG'],not verified,not verified,not verified
+ROLE-07,"Design (product, communication, fashion)",Any; portfolio matters,14,4,unverified prototype,[],not verified,not verified,not verified
+ROLE-08,Architecture,Science PCM,12,5,unverified prototype,['NTA-ARCH'],not verified,not verified,not verified
+ROLE-09,Data science and analytics,Science PCM or Commerce with maths,8,4,unverified prototype,['IITM-DS'],not verified,not verified,not verified
+ROLE-10,Research science (BSc to PhD),Science PCM or PCB,4,8,unverified prototype,[],not verified,not verified,not verified
+ROLE-11,Civil services route (BA then UPSC),Humanities,5,6,unverified prototype,['UPSC-CSE'],not verified,not verified,not verified
+ROLE-12,Psychology and counselling,Humanities or Science,8,5,unverified prototype,[],not verified,not verified,not verified
+ROLE-13,Teaching and education,Any,4,4,unverified prototype,[],not verified,not verified,not verified
+ROLE-14,Entrepreneurship (via commerce or any degree),Commerce or Any,6,3,unverified prototype,[],not verified,not verified,not verified
+ROLE-15,Hospitality and culinary,Any,8,3,unverified prototype,['NCHM-HHA'],not verified,not verified,not verified
+ROLE-16,Defence (NDA / officer entry),Science PCM preferred,1,3,unverified prototype,['UPSC-NDA'],not verified,not verified,not verified
+ROLE-17,"Media, journalism and content",Humanities,8,3,unverified prototype,[],not verified,not verified,not verified
+ROLE-18,Physiotherapy and sports science,Science PCB,6,4,unverified prototype,[],not verified,not verified,not verified
+ROLE-19,Pharmacy,Science PCB or PCM,6,4,unverified prototype,[],not verified,not verified,not verified
+ROLE-20,Nursing and allied health,Science PCB,4,4,unverified prototype,[],not verified,not verified,not verified
+ROLE-21,Commercial pilot,Science PCM,60,3,unverified prototype,[],not verified,not verified,not verified
+ROLE-22,Fine or performing arts,Any,6,5,unverified prototype,[],not verified,not verified,not verified
+ROLE-23,Economics and finance (BA/BSc Eco to finance),Commerce or Humanities with maths,10,4,unverified prototype,[],not verified,not verified,not verified
+ROLE-24,Skilled trades and technical diploma,Diploma after Class 10 or Science,2,2,unverified prototype,['DGT-CTS'],not verified,not verified,not verified

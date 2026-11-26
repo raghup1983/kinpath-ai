@@ -1,0 +1,209 @@
+case_id,mirror_id,teen_option_index,parent_option_index,same_option,teen_driver,parent_driver,both_drivers_present,drivers_match,teen_constraint_present,parent_constraint_present,teen_question_id,parent_question_id,teen_answer_text,parent_answer_text,gap_label,label_source,is_observed_family,split,mirror_group_fold
+bestat:0:0,bestat,0,0,1,mastery,mastery,1,1,0,0,t_bestat,p_bestat,"Working out how things work, taking them apart, fixing them","Working out how things work, fixing, building",aligned,prototype_html_rule,False,train,2
+bestat:0:1,bestat,0,1,0,mastery,belonging,1,0,0,0,t_bestat,p_bestat,"Working out how things work, taking them apart, fixing them","People: reading a room, getting others along",values,prototype_html_rule,False,train,2
+bestat:0:2,bestat,0,2,0,mastery,meaning,1,0,0,0,t_bestat,p_bestat,"Working out how things work, taking them apart, fixing them","Making things: drawing, writing, designing",values,prototype_html_rule,False,train,2
+bestat:0:3,bestat,0,3,0,mastery,standing,1,0,0,0,t_bestat,p_bestat,"Working out how things work, taking them apart, fixing them",Competing and winning,values,prototype_html_rule,False,train,2
+bestat:1:0,bestat,1,0,0,belonging,mastery,1,0,0,0,t_bestat,p_bestat,"Reading people, calming a room, getting a group to agree","Working out how things work, fixing, building",values,prototype_html_rule,False,train,2
+bestat:1:1,bestat,1,1,1,belonging,belonging,1,1,0,0,t_bestat,p_bestat,"Reading people, calming a room, getting a group to agree","People: reading a room, getting others along",aligned,prototype_html_rule,False,train,2
+bestat:1:2,bestat,1,2,0,belonging,meaning,1,0,0,0,t_bestat,p_bestat,"Reading people, calming a room, getting a group to agree","Making things: drawing, writing, designing",values,prototype_html_rule,False,train,2
+bestat:1:3,bestat,1,3,0,belonging,standing,1,0,0,0,t_bestat,p_bestat,"Reading people, calming a room, getting a group to agree",Competing and winning,values,prototype_html_rule,False,test,2
+bestat:2:0,bestat,2,0,0,meaning,mastery,1,0,0,0,t_bestat,p_bestat,"Making things: drawing, building, writing, designing","Working out how things work, fixing, building",values,prototype_html_rule,False,train,2
+bestat:2:1,bestat,2,1,0,meaning,belonging,1,0,0,0,t_bestat,p_bestat,"Making things: drawing, building, writing, designing","People: reading a room, getting others along",values,prototype_html_rule,False,train,2
+bestat:2:2,bestat,2,2,1,meaning,meaning,1,1,0,0,t_bestat,p_bestat,"Making things: drawing, building, writing, designing","Making things: drawing, writing, designing",aligned,prototype_html_rule,False,train,2
+bestat:2:3,bestat,2,3,0,meaning,standing,1,0,0,0,t_bestat,p_bestat,"Making things: drawing, building, writing, designing",Competing and winning,values,prototype_html_rule,False,train,2
+bestat:3:0,bestat,3,0,0,standing,mastery,1,0,0,0,t_bestat,p_bestat,"Competing, pushing, finishing first","Working out how things work, fixing, building",values,prototype_html_rule,False,train,2
+bestat:3:1,bestat,3,1,0,standing,belonging,1,0,0,0,t_bestat,p_bestat,"Competing, pushing, finishing first","People: reading a room, getting others along",values,prototype_html_rule,False,test,2
+bestat:3:2,bestat,3,2,0,standing,meaning,1,0,0,0,t_bestat,p_bestat,"Competing, pushing, finishing first","Making things: drawing, writing, designing",values,prototype_html_rule,False,train,2
+bestat:3:3,bestat,3,3,1,standing,standing,1,1,0,0,t_bestat,p_bestat,"Competing, pushing, finishing first",Competing and winning,aligned,prototype_html_rule,False,train,2
+compare:0:0,compare,0,0,1,none,none,0,0,0,0,t_compare,p_compare,"They defend me, and mean it","Defend my child, and mean it",aligned,prototype_html_rule,False,train,1
+compare:0:1,compare,0,1,0,none,none,0,0,0,0,t_compare,p_compare,"They defend me, and mean it","Laugh it off, but it stays with me",information,prototype_html_rule,False,train,1
+compare:0:2,compare,0,2,0,none,none,0,0,0,0,t_compare,p_compare,"They defend me, and mean it",Quietly agree; the relative has a point,information,prototype_html_rule,False,test,1
+compare:0:3,compare,0,3,0,none,none,0,0,0,0,t_compare,p_compare,"They defend me, and mean it",Nobody compares; it's not that kind of family,information,prototype_html_rule,False,train,1
+compare:1:0,compare,1,0,0,none,none,0,0,0,0,t_compare,p_compare,"They laugh it off, but it comes up later","Defend my child, and mean it",information,prototype_html_rule,False,test,1
+compare:1:1,compare,1,1,1,none,none,0,0,0,0,t_compare,p_compare,"They laugh it off, but it comes up later","Laugh it off, but it stays with me",aligned,prototype_html_rule,False,train,1
+compare:1:2,compare,1,2,0,none,none,0,0,0,0,t_compare,p_compare,"They laugh it off, but it comes up later",Quietly agree; the relative has a point,information,prototype_html_rule,False,train,1
+compare:1:3,compare,1,3,0,none,none,0,0,0,0,t_compare,p_compare,"They laugh it off, but it comes up later",Nobody compares; it's not that kind of family,information,prototype_html_rule,False,test,1
+compare:2:0,compare,2,0,0,none,none,0,0,0,0,t_compare,p_compare,They agree with the relative,"Defend my child, and mean it",information,prototype_html_rule,False,train,1
+compare:2:1,compare,2,1,0,none,none,0,0,0,0,t_compare,p_compare,They agree with the relative,"Laugh it off, but it stays with me",information,prototype_html_rule,False,train,1
+compare:2:2,compare,2,2,1,none,none,0,0,0,0,t_compare,p_compare,They agree with the relative,Quietly agree; the relative has a point,aligned,prototype_html_rule,False,train,1
+compare:2:3,compare,2,3,0,none,none,0,0,0,0,t_compare,p_compare,They agree with the relative,Nobody compares; it's not that kind of family,information,prototype_html_rule,False,train,1
+compare:3:0,compare,3,0,0,none,none,0,0,0,0,t_compare,p_compare,Nobody compares; it's not that kind of family,"Defend my child, and mean it",information,prototype_html_rule,False,train,1
+compare:3:1,compare,3,1,0,none,none,0,0,0,0,t_compare,p_compare,Nobody compares; it's not that kind of family,"Laugh it off, but it stays with me",information,prototype_html_rule,False,train,1
+compare:3:2,compare,3,2,0,none,none,0,0,0,0,t_compare,p_compare,Nobody compares; it's not that kind of family,Quietly agree; the relative has a point,information,prototype_html_rule,False,train,1
+compare:3:3,compare,3,3,1,none,none,0,0,0,0,t_compare,p_compare,Nobody compares; it's not that kind of family,Nobody compares; it's not that kind of family,aligned,prototype_html_rule,False,test,1
+parentview:0:0,parentview,0,0,1,none,none,0,0,0,0,t_parentview,p_childwants,Exactly what I want; we've talked and they listen,Exactly what I do want; we've talked,aligned,prototype_html_rule,False,train,0
+parentview:0:1,parentview,0,1,0,none,none,0,0,0,0,t_parentview,p_childwants,Exactly what I want; we've talked and they listen,Something more demanding than I actually expect,information,prototype_html_rule,False,train,0
+parentview:0:2,parentview,0,2,0,none,none,0,0,0,1,t_parentview,p_childwants,Exactly what I want; we've talked and they listen,My own profession or one like it,constraint,prototype_html_rule,False,train,0
+parentview:0:3,parentview,0,3,0,none,none,0,0,0,0,t_parentview,p_childwants,Exactly what I want; we've talked and they listen,I genuinely don't know what they think I want,information,prototype_html_rule,False,test,0
+parentview:1:0,parentview,1,0,0,none,none,0,0,0,0,t_parentview,p_childwants,What they want; they assume I agree,Exactly what I do want; we've talked,information,prototype_html_rule,False,train,0
+parentview:1:1,parentview,1,1,1,none,none,0,0,0,0,t_parentview,p_childwants,What they want; they assume I agree,Something more demanding than I actually expect,aligned,prototype_html_rule,False,train,0
+parentview:1:2,parentview,1,2,0,none,none,0,0,0,1,t_parentview,p_childwants,What they want; they assume I agree,My own profession or one like it,constraint,prototype_html_rule,False,train,0
+parentview:1:3,parentview,1,3,0,none,none,0,0,0,0,t_parentview,p_childwants,What they want; they assume I agree,I genuinely don't know what they think I want,information,prototype_html_rule,False,train,0
+parentview:2:0,parentview,2,0,0,none,none,0,0,1,0,t_parentview,p_childwants,"Their own line of work, or whatever pays most",Exactly what I do want; we've talked,constraint,prototype_html_rule,False,train,0
+parentview:2:1,parentview,2,1,0,none,none,0,0,1,0,t_parentview,p_childwants,"Their own line of work, or whatever pays most",Something more demanding than I actually expect,constraint,prototype_html_rule,False,train,0
+parentview:2:2,parentview,2,2,1,none,none,0,0,1,1,t_parentview,p_childwants,"Their own line of work, or whatever pays most",My own profession or one like it,aligned,prototype_html_rule,False,test,0
+parentview:2:3,parentview,2,3,0,none,none,0,0,1,0,t_parentview,p_childwants,"Their own line of work, or whatever pays most",I genuinely don't know what they think I want,constraint,prototype_html_rule,False,train,0
+parentview:3:0,parentview,3,0,0,none,none,0,0,0,0,t_parentview,p_childwants,"They'd say they don't know, and they'd be right",Exactly what I do want; we've talked,information,prototype_html_rule,False,train,0
+parentview:3:1,parentview,3,1,0,none,none,0,0,0,0,t_parentview,p_childwants,"They'd say they don't know, and they'd be right",Something more demanding than I actually expect,information,prototype_html_rule,False,test,0
+parentview:3:2,parentview,3,2,0,none,none,0,0,0,1,t_parentview,p_childwants,"They'd say they don't know, and they'd be right",My own profession or one like it,constraint,prototype_html_rule,False,train,0
+parentview:3:3,parentview,3,3,1,none,none,0,0,0,0,t_parentview,p_childwants,"They'd say they don't know, and they'd be right",I genuinely don't know what they think I want,aligned,prototype_html_rule,False,train,0
+risk:0:0,risk,0,0,1,none,none,0,0,0,0,t_risk,p_risk,Quite a lot; a wrong turn would be fine,Quite a lot; a wrong turn would be recoverable,aligned,prototype_html_rule,False,train,4
+risk:0:1,risk,0,1,0,none,none,0,0,0,0,t_risk,p_risk,Quite a lot; a wrong turn would be fine,"Some, if there is a fallback",information,prototype_html_rule,False,train,4
+risk:0:2,risk,0,2,0,none,none,0,0,0,1,t_risk,p_risk,Quite a lot; a wrong turn would be fine,Very little; it needs to work first time,constraint,prototype_html_rule,False,train,4
+risk:0:3,risk,0,3,0,none,none,0,0,0,1,t_risk,p_risk,Quite a lot; a wrong turn would be fine,I don't want my child to know how little,constraint,prototype_html_rule,False,train,4
+risk:1:0,risk,1,0,0,none,none,0,0,0,0,t_risk,p_risk,"Some, if there is a fallback",Quite a lot; a wrong turn would be recoverable,information,prototype_html_rule,False,train,4
+risk:1:1,risk,1,1,1,none,none,0,0,0,0,t_risk,p_risk,"Some, if there is a fallback","Some, if there is a fallback",aligned,prototype_html_rule,False,train,4
+risk:1:2,risk,1,2,0,none,none,0,0,0,1,t_risk,p_risk,"Some, if there is a fallback",Very little; it needs to work first time,constraint,prototype_html_rule,False,test,4
+risk:1:3,risk,1,3,0,none,none,0,0,0,1,t_risk,p_risk,"Some, if there is a fallback",I don't want my child to know how little,constraint,prototype_html_rule,False,train,4
+risk:2:0,risk,2,0,0,none,none,0,0,1,0,t_risk,p_risk,Very little; it needs to work first time,Quite a lot; a wrong turn would be recoverable,constraint,prototype_html_rule,False,train,4
+risk:2:1,risk,2,1,0,none,none,0,0,1,0,t_risk,p_risk,Very little; it needs to work first time,"Some, if there is a fallback",constraint,prototype_html_rule,False,test,4
+risk:2:2,risk,2,2,1,none,none,0,0,1,1,t_risk,p_risk,Very little; it needs to work first time,Very little; it needs to work first time,aligned,prototype_html_rule,False,test,4
+risk:2:3,risk,2,3,0,none,none,0,0,1,1,t_risk,p_risk,Very little; it needs to work first time,I don't want my child to know how little,constraint,prototype_html_rule,False,train,4
+risk:3:0,risk,3,0,0,none,none,0,0,1,0,t_risk,p_risk,I don't know; it isn't something we talk about at home,Quite a lot; a wrong turn would be recoverable,constraint,prototype_html_rule,False,test,4
+risk:3:1,risk,3,1,0,none,none,0,0,1,0,t_risk,p_risk,I don't know; it isn't something we talk about at home,"Some, if there is a fallback",constraint,prototype_html_rule,False,train,4
+risk:3:2,risk,3,2,0,none,none,0,0,1,1,t_risk,p_risk,I don't know; it isn't something we talk about at home,Very little; it needs to work first time,constraint,prototype_html_rule,False,train,4
+risk:3:3,risk,3,3,1,none,none,0,0,1,1,t_risk,p_risk,I don't know; it isn't something we talk about at home,I don't want my child to know how little,aligned,prototype_html_rule,False,train,4
+story1:0:0,story1,0,0,1,none,none,0,0,0,0,t_story1,p_story1,Relief: now nobody can argue with what I choose,Relief: the doors are open now,aligned,prototype_html_rule,False,train,3
+story1:0:1,story1,0,1,0,none,none,0,0,0,0,t_story1,p_story1,Relief: now nobody can argue with what I choose,Now science is possible; we should push for it,information,prototype_html_rule,False,train,3
+story1:0:2,story1,0,2,0,none,none,0,0,0,0,t_story1,p_story1,Relief: now nobody can argue with what I choose,"Pride, and wanting to tell everyone",information,prototype_html_rule,False,train,3
+story1:0:3,story1,0,3,0,none,none,0,0,0,0,t_story1,p_story1,Relief: now nobody can argue with what I choose,Let's ask what they want to do with it,information,prototype_html_rule,False,train,3
+story1:1:0,story1,1,0,0,none,none,0,0,0,0,t_story1,p_story1,Pressure: now they'll expect even more,Relief: the doors are open now,information,prototype_html_rule,False,train,3
+story1:1:1,story1,1,1,1,none,none,0,0,0,0,t_story1,p_story1,Pressure: now they'll expect even more,Now science is possible; we should push for it,aligned,prototype_html_rule,False,train,3
+story1:1:2,story1,1,2,0,none,none,0,0,0,0,t_story1,p_story1,Pressure: now they'll expect even more,"Pride, and wanting to tell everyone",information,prototype_html_rule,False,train,3
+story1:1:3,story1,1,3,0,none,none,0,0,0,0,t_story1,p_story1,Pressure: now they'll expect even more,Let's ask what they want to do with it,information,prototype_html_rule,False,train,3
+story1:2:0,story1,2,0,0,standing,none,0,0,0,0,t_story1,p_story1,"Pride, and wanting to tell everyone",Relief: the doors are open now,information,prototype_html_rule,False,train,3
+story1:2:1,story1,2,1,0,standing,none,0,0,0,0,t_story1,p_story1,"Pride, and wanting to tell everyone",Now science is possible; we should push for it,information,prototype_html_rule,False,train,3
+story1:2:2,story1,2,2,1,standing,none,0,0,0,0,t_story1,p_story1,"Pride, and wanting to tell everyone","Pride, and wanting to tell everyone",aligned,prototype_html_rule,False,test,3
+story1:2:3,story1,2,3,0,standing,none,0,0,0,0,t_story1,p_story1,"Pride, and wanting to tell everyone",Let's ask what they want to do with it,information,prototype_html_rule,False,train,3
+story1:3:0,story1,3,0,0,none,none,0,0,0,0,t_story1,p_story1,Nothing much; marks don't tell me what I want,Relief: the doors are open now,information,prototype_html_rule,False,train,3
+story1:3:1,story1,3,1,0,none,none,0,0,0,0,t_story1,p_story1,Nothing much; marks don't tell me what I want,Now science is possible; we should push for it,information,prototype_html_rule,False,train,3
+story1:3:2,story1,3,2,0,none,none,0,0,0,0,t_story1,p_story1,Nothing much; marks don't tell me what I want,"Pride, and wanting to tell everyone",information,prototype_html_rule,False,train,3
+story1:3:3,story1,3,3,1,none,none,0,0,0,0,t_story1,p_story1,Nothing much; marks don't tell me what I want,Let's ask what they want to do with it,aligned,prototype_html_rule,False,train,3
+story2:0:0,story2,0,0,1,none,none,0,0,0,0,t_story2,p_story2,"Questions, but real ones; they want to understand",Real questions; I'd want to understand it,aligned,prototype_html_rule,False,test,2
+story2:0:1,story2,0,1,0,none,none,0,0,0,0,t_story2,p_story2,"Questions, but real ones; they want to understand","'We'll see', and change the subject for now",information,prototype_html_rule,False,train,2
+story2:0:2,story2,0,2,0,none,none,0,0,0,0,t_story2,p_story2,"Questions, but real ones; they want to understand","The reasons it won't work, for their own good",information,prototype_html_rule,False,test,2
+story2:0:3,story2,0,3,0,none,none,0,0,0,0,t_story2,p_story2,"Questions, but real ones; they want to understand","Support out loud, worry in private",information,prototype_html_rule,False,test,2
+story2:1:0,story2,1,0,0,none,none,0,0,0,0,t_story2,p_story2,"'We'll see', and the subject changes",Real questions; I'd want to understand it,information,prototype_html_rule,False,test,2
+story2:1:1,story2,1,1,1,none,none,0,0,0,0,t_story2,p_story2,"'We'll see', and the subject changes","'We'll see', and change the subject for now",aligned,prototype_html_rule,False,train,2
+story2:1:2,story2,1,2,0,none,none,0,0,0,0,t_story2,p_story2,"'We'll see', and the subject changes","The reasons it won't work, for their own good",information,prototype_html_rule,False,train,2
+story2:1:3,story2,1,3,0,none,none,0,0,0,0,t_story2,p_story2,"'We'll see', and the subject changes","Support out loud, worry in private",information,prototype_html_rule,False,train,2
+story2:2:0,story2,2,0,0,none,none,0,0,0,0,t_story2,p_story2,A list of reasons it won't work,Real questions; I'd want to understand it,information,prototype_html_rule,False,train,2
+story2:2:1,story2,2,1,0,none,none,0,0,0,0,t_story2,p_story2,A list of reasons it won't work,"'We'll see', and change the subject for now",information,prototype_html_rule,False,train,2
+story2:2:2,story2,2,2,1,none,none,0,0,0,0,t_story2,p_story2,A list of reasons it won't work,"The reasons it won't work, for their own good",aligned,prototype_html_rule,False,test,2
+story2:2:3,story2,2,3,0,none,none,0,0,0,0,t_story2,p_story2,A list of reasons it won't work,"Support out loud, worry in private",information,prototype_html_rule,False,train,2
+story2:3:0,story2,3,0,0,none,none,0,0,0,0,t_story2,p_story2,"They say yes, but I can tell they're worried",Real questions; I'd want to understand it,information,prototype_html_rule,False,train,2
+story2:3:1,story2,3,1,0,none,none,0,0,0,0,t_story2,p_story2,"They say yes, but I can tell they're worried","'We'll see', and change the subject for now",information,prototype_html_rule,False,train,2
+story2:3:2,story2,3,2,0,none,none,0,0,0,0,t_story2,p_story2,"They say yes, but I can tell they're worried","The reasons it won't work, for their own good",information,prototype_html_rule,False,test,2
+story2:3:3,story2,3,3,1,none,none,0,0,0,0,t_story2,p_story2,"They say yes, but I can tell they're worried","Support out loud, worry in private",aligned,prototype_html_rule,False,train,2
+success:0:0,success,0,0,1,money,money,1,1,0,0,t_success,p_success,Earning well enough that money is never the problem,Financial security so that money is never their problem,aligned,prototype_html_rule,False,train,1
+success:0:1,success,0,1,0,money,standing,1,0,0,0,t_success,p_success,Earning well enough that money is never the problem,Respect: a profession people recognise and value,values,prototype_html_rule,False,train,1
+success:0:2,success,0,2,0,money,meaning,1,0,0,0,t_success,p_success,Earning well enough that money is never the problem,Doing work they love and would choose again,values,prototype_html_rule,False,train,1
+success:0:3,success,0,3,0,money,belonging,1,0,0,0,t_success,p_success,Earning well enough that money is never the problem,A good family life and time for the people they love,values,prototype_html_rule,False,train,1
+success:1:0,success,1,0,0,standing,money,1,0,0,0,t_success,p_success,Being respected for what I know or do,Financial security so that money is never their problem,values,prototype_html_rule,False,train,1
+success:1:1,success,1,1,1,standing,standing,1,1,0,0,t_success,p_success,Being respected for what I know or do,Respect: a profession people recognise and value,aligned,prototype_html_rule,False,train,1
+success:1:2,success,1,2,0,standing,meaning,1,0,0,0,t_success,p_success,Being respected for what I know or do,Doing work they love and would choose again,values,prototype_html_rule,False,train,1
+success:1:3,success,1,3,0,standing,belonging,1,0,0,0,t_success,p_success,Being respected for what I know or do,A good family life and time for the people they love,values,prototype_html_rule,False,train,1
+success:2:0,success,2,0,0,meaning,money,1,0,0,0,t_success,p_success,Doing work I would do even if nobody watched,Financial security so that money is never their problem,values,prototype_html_rule,False,train,1
+success:2:1,success,2,1,0,meaning,standing,1,0,0,0,t_success,p_success,Doing work I would do even if nobody watched,Respect: a profession people recognise and value,values,prototype_html_rule,False,test,1
+success:2:2,success,2,2,1,meaning,meaning,1,1,0,0,t_success,p_success,Doing work I would do even if nobody watched,Doing work they love and would choose again,aligned,prototype_html_rule,False,train,1
+success:2:3,success,2,3,0,meaning,belonging,1,0,0,0,t_success,p_success,Doing work I would do even if nobody watched,A good family life and time for the people they love,values,prototype_html_rule,False,train,1
+success:3:0,success,3,0,0,belonging,money,1,0,0,0,t_success,p_success,Being close to the people I love and having time for them,Financial security so that money is never their problem,values,prototype_html_rule,False,train,1
+success:3:1,success,3,1,0,belonging,standing,1,0,0,0,t_success,p_success,Being close to the people I love and having time for them,Respect: a profession people recognise and value,values,prototype_html_rule,False,train,1
+success:3:2,success,3,2,0,belonging,meaning,1,0,0,0,t_success,p_success,Being close to the people I love and having time for them,Doing work they love and would choose again,values,prototype_html_rule,False,train,1
+success:3:3,success,3,3,1,belonging,belonging,1,1,0,0,t_success,p_success,Being close to the people I love and having time for them,A good family life and time for the people they love,aligned,prototype_html_rule,False,train,1
+table:0:0,table,0,0,1,belonging,none,0,0,0,0,t_table,p_table,"Everyone in a circle, talk flows","Everyone in a circle, talk flows",aligned,prototype_html_rule,False,test,0
+table:0:1,table,0,1,0,belonging,none,0,0,0,0,t_table,p_table,"Everyone in a circle, talk flows","One person talks, the rest listen",information,prototype_html_rule,False,train,0
+table:0:2,table,0,2,0,belonging,none,0,0,0,0,t_table,p_table,"Everyone in a circle, talk flows",My child sits a little apart,information,prototype_html_rule,False,train,0
+table:0:3,table,0,3,0,belonging,none,0,0,0,0,t_table,p_table,"Everyone in a circle, talk flows",Everyone busy with their own thing,information,prototype_html_rule,False,test,0
+table:1:0,table,1,0,0,none,none,0,0,0,0,t_table,p_table,"One person talks, the rest listen","Everyone in a circle, talk flows",information,prototype_html_rule,False,test,0
+table:1:1,table,1,1,1,none,none,0,0,0,0,t_table,p_table,"One person talks, the rest listen","One person talks, the rest listen",aligned,prototype_html_rule,False,train,0
+table:1:2,table,1,2,0,none,none,0,0,0,0,t_table,p_table,"One person talks, the rest listen",My child sits a little apart,information,prototype_html_rule,False,train,0
+table:1:3,table,1,3,0,none,none,0,0,0,0,t_table,p_table,"One person talks, the rest listen",Everyone busy with their own thing,information,prototype_html_rule,False,test,0
+table:2:0,table,2,0,0,none,none,0,0,0,0,t_table,p_table,I sit a little apart,"Everyone in a circle, talk flows",information,prototype_html_rule,False,train,0
+table:2:1,table,2,1,0,none,none,0,0,0,0,t_table,p_table,I sit a little apart,"One person talks, the rest listen",information,prototype_html_rule,False,train,0
+table:2:2,table,2,2,1,none,none,0,0,0,0,t_table,p_table,I sit a little apart,My child sits a little apart,aligned,prototype_html_rule,False,train,0
+table:2:3,table,2,3,0,none,none,0,0,0,0,t_table,p_table,I sit a little apart,Everyone busy with their own thing,information,prototype_html_rule,False,train,0
+table:3:0,table,3,0,0,none,none,0,0,0,0,t_table,p_table,Everyone busy with their own thing,"Everyone in a circle, talk flows",information,prototype_html_rule,False,test,0
+table:3:1,table,3,1,0,none,none,0,0,0,0,t_table,p_table,Everyone busy with their own thing,"One person talks, the rest listen",information,prototype_html_rule,False,train,0
+table:3:2,table,3,2,0,none,none,0,0,0,0,t_table,p_table,Everyone busy with their own thing,My child sits a little apart,information,prototype_html_rule,False,train,0
+table:3:3,table,3,3,1,none,none,0,0,0,0,t_table,p_table,Everyone busy with their own thing,Everyone busy with their own thing,aligned,prototype_html_rule,False,train,0
+tenyears:0:0,tenyears,0,0,1,money,money,1,1,0,0,t_tenyears,p_tenyears,"A steady job, a good salary, my own place, weekends free","A steady job, a good salary, their own place, settled",aligned,prototype_html_rule,False,train,4
+tenyears:0:1,tenyears,0,1,0,money,mastery,1,0,0,0,t_tenyears,p_tenyears,"A steady job, a good salary, my own place, weekends free","Running something of their own, uncertain but theirs",values,prototype_html_rule,False,test,4
+tenyears:0:2,tenyears,0,2,0,money,meaning,1,0,0,0,t_tenyears,p_tenyears,"A steady job, a good salary, my own place, weekends free","Work that matters to them, even if it pays less",values,prototype_html_rule,False,train,4
+tenyears:0:3,tenyears,0,3,0,money,standing,1,0,0,0,t_tenyears,p_tenyears,"A steady job, a good salary, my own place, weekends free",Respected in a profession people recognise,values,prototype_html_rule,False,train,4
+tenyears:1:0,tenyears,1,0,0,mastery,money,1,0,0,0,t_tenyears,p_tenyears,"Running something of my own, uncertain but mine","A steady job, a good salary, their own place, settled",values,prototype_html_rule,False,test,4
+tenyears:1:1,tenyears,1,1,1,mastery,mastery,1,1,0,0,t_tenyears,p_tenyears,"Running something of my own, uncertain but mine","Running something of their own, uncertain but theirs",aligned,prototype_html_rule,False,train,4
+tenyears:1:2,tenyears,1,2,0,mastery,meaning,1,0,0,0,t_tenyears,p_tenyears,"Running something of my own, uncertain but mine","Work that matters to them, even if it pays less",values,prototype_html_rule,False,train,4
+tenyears:1:3,tenyears,1,3,0,mastery,standing,1,0,0,0,t_tenyears,p_tenyears,"Running something of my own, uncertain but mine",Respected in a profession people recognise,values,prototype_html_rule,False,test,4
+tenyears:2:0,tenyears,2,0,0,meaning,money,1,0,0,0,t_tenyears,p_tenyears,"Work that matters to someone, even if it pays less","A steady job, a good salary, their own place, settled",values,prototype_html_rule,False,train,4
+tenyears:2:1,tenyears,2,1,0,meaning,mastery,1,0,0,0,t_tenyears,p_tenyears,"Work that matters to someone, even if it pays less","Running something of their own, uncertain but theirs",values,prototype_html_rule,False,train,4
+tenyears:2:2,tenyears,2,2,1,meaning,meaning,1,1,0,0,t_tenyears,p_tenyears,"Work that matters to someone, even if it pays less","Work that matters to them, even if it pays less",aligned,prototype_html_rule,False,train,4
+tenyears:2:3,tenyears,2,3,0,meaning,standing,1,0,0,0,t_tenyears,p_tenyears,"Work that matters to someone, even if it pays less",Respected in a profession people recognise,values,prototype_html_rule,False,test,4
+tenyears:3:0,tenyears,3,0,0,none,money,0,0,0,0,t_tenyears,p_tenyears,"I can see the house and the people, but not the work","A steady job, a good salary, their own place, settled",information,prototype_html_rule,False,train,4
+tenyears:3:1,tenyears,3,1,0,none,mastery,0,0,0,0,t_tenyears,p_tenyears,"I can see the house and the people, but not the work","Running something of their own, uncertain but theirs",information,prototype_html_rule,False,train,4
+tenyears:3:2,tenyears,3,2,0,none,meaning,0,0,0,0,t_tenyears,p_tenyears,"I can see the house and the people, but not the work","Work that matters to them, even if it pays less",information,prototype_html_rule,False,train,4
+tenyears:3:3,tenyears,3,3,1,none,standing,0,0,0,0,t_tenyears,p_tenyears,"I can see the house and the people, but not the work",Respected in a profession people recognise,aligned,prototype_html_rule,False,train,4
+unsaid:0:0,unsaid,0,0,1,none,none,0,0,0,0,t_unsaid,p_unsaid,That I don't want the career they assume I want,That I'm afraid they are not strong enough for what they want,information,prototype_html_rule,False,train,3
+unsaid:0:1,unsaid,0,1,0,none,none,0,0,0,1,t_unsaid,p_unsaid,That I don't want the career they assume I want,That I want them to do what I couldn't,information,prototype_html_rule,False,train,3
+unsaid:0:2,unsaid,0,2,0,none,none,0,0,0,1,t_unsaid,p_unsaid,That I don't want the career they assume I want,That money is tighter than they think,information,prototype_html_rule,False,test,3
+unsaid:0:3,unsaid,0,3,0,none,none,0,0,0,0,t_unsaid,p_unsaid,That I don't want the career they assume I want,Nothing; we say what we think in this house,information,prototype_html_rule,False,test,3
+unsaid:1:0,unsaid,1,0,0,none,none,0,0,0,0,t_unsaid,p_unsaid,That I'm scared I can't do what they expect,That I'm afraid they are not strong enough for what they want,information,prototype_html_rule,False,train,3
+unsaid:1:1,unsaid,1,1,1,none,none,0,0,0,1,t_unsaid,p_unsaid,That I'm scared I can't do what they expect,That I want them to do what I couldn't,information,prototype_html_rule,False,train,3
+unsaid:1:2,unsaid,1,2,0,none,none,0,0,0,1,t_unsaid,p_unsaid,That I'm scared I can't do what they expect,That money is tighter than they think,information,prototype_html_rule,False,train,3
+unsaid:1:3,unsaid,1,3,0,none,none,0,0,0,0,t_unsaid,p_unsaid,That I'm scared I can't do what they expect,Nothing; we say what we think in this house,information,prototype_html_rule,False,train,3
+unsaid:2:0,unsaid,2,0,0,none,none,0,0,1,0,t_unsaid,p_unsaid,"That I want to study somewhere else, away from home",That I'm afraid they are not strong enough for what they want,information,prototype_html_rule,False,train,3
+unsaid:2:1,unsaid,2,1,0,none,none,0,0,1,1,t_unsaid,p_unsaid,"That I want to study somewhere else, away from home",That I want them to do what I couldn't,information,prototype_html_rule,False,train,3
+unsaid:2:2,unsaid,2,2,1,none,none,0,0,1,1,t_unsaid,p_unsaid,"That I want to study somewhere else, away from home",That money is tighter than they think,information,prototype_html_rule,False,train,3
+unsaid:2:3,unsaid,2,3,0,none,none,0,0,1,0,t_unsaid,p_unsaid,"That I want to study somewhere else, away from home",Nothing; we say what we think in this house,information,prototype_html_rule,False,train,3
+unsaid:3:0,unsaid,3,0,0,none,none,0,0,0,0,t_unsaid,p_unsaid,"Nothing, really; they know what I think",That I'm afraid they are not strong enough for what they want,information,prototype_html_rule,False,train,3
+unsaid:3:1,unsaid,3,1,0,none,none,0,0,0,1,t_unsaid,p_unsaid,"Nothing, really; they know what I think",That I want them to do what I couldn't,information,prototype_html_rule,False,train,3
+unsaid:3:2,unsaid,3,2,0,none,none,0,0,0,1,t_unsaid,p_unsaid,"Nothing, really; they know what I think",That money is tighter than they think,information,prototype_html_rule,False,test,3
+unsaid:3:3,unsaid,3,3,1,none,none,0,0,0,0,t_unsaid,p_unsaid,"Nothing, really; they know what I think",Nothing; we say what we think in this house,information,prototype_html_rule,False,train,3
+weather:0:0,weather,0,0,1,none,none,0,0,0,0,t_weather,p_weather,Clear sky,Clear sky,aligned,prototype_html_rule,False,train,2
+weather:0:1,weather,0,1,0,none,none,0,0,0,0,t_weather,p_weather,Clear sky,"Cloudy, but fine",information,prototype_html_rule,False,train,2
+weather:0:2,weather,0,2,0,none,none,0,0,0,0,t_weather,p_weather,Clear sky,Steady rain,information,prototype_html_rule,False,train,2
+weather:0:3,weather,0,3,0,none,none,0,0,0,0,t_weather,p_weather,Clear sky,Storm,information,prototype_html_rule,False,test,2
+weather:1:0,weather,1,0,0,none,none,0,0,0,0,t_weather,p_weather,"Cloudy, but fine",Clear sky,information,prototype_html_rule,False,train,2
+weather:1:1,weather,1,1,1,none,none,0,0,0,0,t_weather,p_weather,"Cloudy, but fine","Cloudy, but fine",aligned,prototype_html_rule,False,train,2
+weather:1:2,weather,1,2,0,none,none,0,0,0,0,t_weather,p_weather,"Cloudy, but fine",Steady rain,information,prototype_html_rule,False,train,2
+weather:1:3,weather,1,3,0,none,none,0,0,0,0,t_weather,p_weather,"Cloudy, but fine",Storm,information,prototype_html_rule,False,test,2
+weather:2:0,weather,2,0,0,none,none,0,0,0,0,t_weather,p_weather,Steady rain,Clear sky,information,prototype_html_rule,False,train,2
+weather:2:1,weather,2,1,0,none,none,0,0,0,0,t_weather,p_weather,Steady rain,"Cloudy, but fine",information,prototype_html_rule,False,train,2
+weather:2:2,weather,2,2,1,none,none,0,0,0,0,t_weather,p_weather,Steady rain,Steady rain,aligned,prototype_html_rule,False,test,2
+weather:2:3,weather,2,3,0,none,none,0,0,0,0,t_weather,p_weather,Steady rain,Storm,information,prototype_html_rule,False,train,2
+weather:3:0,weather,3,0,0,none,none,0,0,0,0,t_weather,p_weather,Storm,Clear sky,information,prototype_html_rule,False,train,2
+weather:3:1,weather,3,1,0,none,none,0,0,0,0,t_weather,p_weather,Storm,"Cloudy, but fine",information,prototype_html_rule,False,train,2
+weather:3:2,weather,3,2,0,none,none,0,0,0,0,t_weather,p_weather,Storm,Steady rain,information,prototype_html_rule,False,train,2
+weather:3:3,weather,3,3,1,none,none,0,0,0,0,t_weather,p_weather,Storm,Storm,aligned,prototype_html_rule,False,train,2
+whodecides:0:0,whodecides,0,0,1,none,none,0,0,0,0,t_whodecides,p_whodecides,"I will, and my parents will back me","My child, with our backing",aligned,prototype_html_rule,False,train,1
+whodecides:0:1,whodecides,0,1,0,none,none,0,0,0,0,t_whodecides,p_whodecides,"I will, and my parents will back me","Together, and my child will have real say",values,prototype_html_rule,False,train,1
+whodecides:0:2,whodecides,0,2,0,none,none,0,0,0,0,t_whodecides,p_whodecides,"I will, and my parents will back me",We will; they are too young to see the consequences,values,prototype_html_rule,False,train,1
+whodecides:0:3,whodecides,0,3,0,none,none,0,0,0,0,t_whodecides,p_whodecides,"I will, and my parents will back me","It will look like their choice, but we'll steer it",values,prototype_html_rule,False,train,1
+whodecides:1:0,whodecides,1,0,0,none,none,0,0,0,0,t_whodecides,p_whodecides,"We'll decide together, and I'll have real say","My child, with our backing",values,prototype_html_rule,False,train,1
+whodecides:1:1,whodecides,1,1,1,none,none,0,0,0,0,t_whodecides,p_whodecides,"We'll decide together, and I'll have real say","Together, and my child will have real say",aligned,prototype_html_rule,False,train,1
+whodecides:1:2,whodecides,1,2,0,none,none,0,0,0,0,t_whodecides,p_whodecides,"We'll decide together, and I'll have real say",We will; they are too young to see the consequences,values,prototype_html_rule,False,train,1
+whodecides:1:3,whodecides,1,3,0,none,none,0,0,0,0,t_whodecides,p_whodecides,"We'll decide together, and I'll have real say","It will look like their choice, but we'll steer it",values,prototype_html_rule,False,train,1
+whodecides:2:0,whodecides,2,0,0,none,none,0,0,0,0,t_whodecides,p_whodecides,My parents will decide and I'll go along,"My child, with our backing",values,prototype_html_rule,False,train,1
+whodecides:2:1,whodecides,2,1,0,none,none,0,0,0,0,t_whodecides,p_whodecides,My parents will decide and I'll go along,"Together, and my child will have real say",values,prototype_html_rule,False,train,1
+whodecides:2:2,whodecides,2,2,1,none,none,0,0,0,0,t_whodecides,p_whodecides,My parents will decide and I'll go along,We will; they are too young to see the consequences,aligned,prototype_html_rule,False,test,1
+whodecides:2:3,whodecides,2,3,0,none,none,0,0,0,0,t_whodecides,p_whodecides,My parents will decide and I'll go along,"It will look like their choice, but we'll steer it",values,prototype_html_rule,False,train,1
+whodecides:3:0,whodecides,3,0,0,none,none,0,0,0,0,t_whodecides,p_whodecides,"It will look like my choice, but it won't be","My child, with our backing",values,prototype_html_rule,False,test,1
+whodecides:3:1,whodecides,3,1,0,none,none,0,0,0,0,t_whodecides,p_whodecides,"It will look like my choice, but it won't be","Together, and my child will have real say",values,prototype_html_rule,False,test,1
+whodecides:3:2,whodecides,3,2,0,none,none,0,0,0,0,t_whodecides,p_whodecides,"It will look like my choice, but it won't be",We will; they are too young to see the consequences,values,prototype_html_rule,False,train,1
+whodecides:3:3,whodecides,3,3,1,none,none,0,0,0,0,t_whodecides,p_whodecides,"It will look like my choice, but it won't be","It will look like their choice, but we'll steer it",aligned,prototype_html_rule,False,train,1
+worry:0:0,worry,0,0,1,none,none,0,0,0,0,t_worry,p_worry,Choosing wrong and being stuck with it,Choosing wrong and being stuck,aligned,prototype_html_rule,False,train,0
+worry:0:1,worry,0,1,0,none,none,0,0,0,0,t_worry,p_worry,Choosing wrong and being stuck with it,Disappointing us,information,prototype_html_rule,False,train,0
+worry:0:2,worry,0,2,0,none,none,0,0,0,0,t_worry,p_worry,Choosing wrong and being stuck with it,Not being good enough at what they want,information,prototype_html_rule,False,train,0
+worry:0:3,worry,0,3,0,none,none,0,0,0,0,t_worry,p_worry,Choosing wrong and being stuck with it,I don't think they worry about it yet,information,prototype_html_rule,False,test,0
+worry:1:0,worry,1,0,0,none,none,0,0,0,0,t_worry,p_worry,Disappointing my parents,Choosing wrong and being stuck,information,prototype_html_rule,False,train,0
+worry:1:1,worry,1,1,1,none,none,0,0,0,0,t_worry,p_worry,Disappointing my parents,Disappointing us,aligned,prototype_html_rule,False,train,0
+worry:1:2,worry,1,2,0,none,none,0,0,0,0,t_worry,p_worry,Disappointing my parents,Not being good enough at what they want,information,prototype_html_rule,False,train,0
+worry:1:3,worry,1,3,0,none,none,0,0,0,0,t_worry,p_worry,Disappointing my parents,I don't think they worry about it yet,information,prototype_html_rule,False,test,0
+worry:2:0,worry,2,0,0,none,none,0,0,0,0,t_worry,p_worry,Not being good enough at the thing I actually want,Choosing wrong and being stuck,information,prototype_html_rule,False,train,0
+worry:2:1,worry,2,1,0,none,none,0,0,0,0,t_worry,p_worry,Not being good enough at the thing I actually want,Disappointing us,information,prototype_html_rule,False,train,0
+worry:2:2,worry,2,2,1,none,none,0,0,0,0,t_worry,p_worry,Not being good enough at the thing I actually want,Not being good enough at what they want,aligned,prototype_html_rule,False,train,0
+worry:2:3,worry,2,3,0,none,none,0,0,0,0,t_worry,p_worry,Not being good enough at the thing I actually want,I don't think they worry about it yet,information,prototype_html_rule,False,train,0
+worry:3:0,worry,3,0,0,none,none,0,0,0,0,t_worry,p_worry,"Honestly, I don't think about it much yet",Choosing wrong and being stuck,information,prototype_html_rule,False,train,0
+worry:3:1,worry,3,1,0,none,none,0,0,0,0,t_worry,p_worry,"Honestly, I don't think about it much yet",Disappointing us,information,prototype_html_rule,False,train,0
+worry:3:2,worry,3,2,0,none,none,0,0,0,0,t_worry,p_worry,"Honestly, I don't think about it much yet",Not being good enough at what they want,information,prototype_html_rule,False,train,0
+worry:3:3,worry,3,3,1,none,none,0,0,0,0,t_worry,p_worry,"Honestly, I don't think about it much yet",I don't think they worry about it yet,aligned,prototype_html_rule,False,test,0

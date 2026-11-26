@@ -1,0 +1,43 @@
+case_id,mirror_id,teen_option_index,parent_option_index,same_option,teen_driver,parent_driver,both_drivers_present,drivers_match,teen_constraint_present,parent_constraint_present,teen_question_id,parent_question_id,teen_answer_text,parent_answer_text,gap_label,label_source,is_observed_family,split,mirror_group_fold
+table:0:3,table,0,3,0,belonging,none,0,0,0,0,t_table,p_table,"Everyone in a circle, talk flows",Everyone busy with their own thing,information,prototype_html_rule,False,test,0
+weather:0:3,weather,0,3,0,none,none,0,0,0,0,t_weather,p_weather,Clear sky,Storm,information,prototype_html_rule,False,test,2
+tenyears:1:3,tenyears,1,3,0,mastery,standing,1,0,0,0,t_tenyears,p_tenyears,"Running something of my own, uncertain but mine",Respected in a profession people recognise,values,prototype_html_rule,False,test,4
+unsaid:0:3,unsaid,0,3,0,none,none,0,0,0,0,t_unsaid,p_unsaid,That I don't want the career they assume I want,Nothing; we say what we think in this house,information,prototype_html_rule,False,test,3
+story1:2:2,story1,2,2,1,standing,none,0,0,0,0,t_story1,p_story1,"Pride, and wanting to tell everyone","Pride, and wanting to tell everyone",aligned,prototype_html_rule,False,test,3
+table:0:0,table,0,0,1,belonging,none,0,0,0,0,t_table,p_table,"Everyone in a circle, talk flows","Everyone in a circle, talk flows",aligned,prototype_html_rule,False,test,0
+story2:0:2,story2,0,2,0,none,none,0,0,0,0,t_story2,p_story2,"Questions, but real ones; they want to understand","The reasons it won't work, for their own good",information,prototype_html_rule,False,test,2
+table:3:0,table,3,0,0,none,none,0,0,0,0,t_table,p_table,Everyone busy with their own thing,"Everyone in a circle, talk flows",information,prototype_html_rule,False,test,0
+worry:3:3,worry,3,3,1,none,none,0,0,0,0,t_worry,p_worry,"Honestly, I don't think about it much yet",I don't think they worry about it yet,aligned,prototype_html_rule,False,test,0
+whodecides:2:2,whodecides,2,2,1,none,none,0,0,0,0,t_whodecides,p_whodecides,My parents will decide and I'll go along,We will; they are too young to see the consequences,aligned,prototype_html_rule,False,test,1
+bestat:3:1,bestat,3,1,0,standing,belonging,1,0,0,0,t_bestat,p_bestat,"Competing, pushing, finishing first","People: reading a room, getting others along",values,prototype_html_rule,False,test,2
+risk:1:2,risk,1,2,0,none,none,0,0,0,1,t_risk,p_risk,"Some, if there is a fallback",Very little; it needs to work first time,constraint,prototype_html_rule,False,test,4
+bestat:1:3,bestat,1,3,0,belonging,standing,1,0,0,0,t_bestat,p_bestat,"Reading people, calming a room, getting a group to agree",Competing and winning,values,prototype_html_rule,False,test,2
+weather:1:3,weather,1,3,0,none,none,0,0,0,0,t_weather,p_weather,"Cloudy, but fine",Storm,information,prototype_html_rule,False,test,2
+success:2:1,success,2,1,0,meaning,standing,1,0,0,0,t_success,p_success,Doing work I would do even if nobody watched,Respect: a profession people recognise and value,values,prototype_html_rule,False,test,1
+whodecides:3:1,whodecides,3,1,0,none,none,0,0,0,0,t_whodecides,p_whodecides,"It will look like my choice, but it won't be","Together, and my child will have real say",values,prototype_html_rule,False,test,1
+story2:0:0,story2,0,0,1,none,none,0,0,0,0,t_story2,p_story2,"Questions, but real ones; they want to understand",Real questions; I'd want to understand it,aligned,prototype_html_rule,False,test,2
+risk:3:0,risk,3,0,0,none,none,0,0,1,0,t_risk,p_risk,I don't know; it isn't something we talk about at home,Quite a lot; a wrong turn would be recoverable,constraint,prototype_html_rule,False,test,4
+tenyears:2:3,tenyears,2,3,0,meaning,standing,1,0,0,0,t_tenyears,p_tenyears,"Work that matters to someone, even if it pays less",Respected in a profession people recognise,values,prototype_html_rule,False,test,4
+compare:3:3,compare,3,3,1,none,none,0,0,0,0,t_compare,p_compare,Nobody compares; it's not that kind of family,Nobody compares; it's not that kind of family,aligned,prototype_html_rule,False,test,1
+weather:2:2,weather,2,2,1,none,none,0,0,0,0,t_weather,p_weather,Steady rain,Steady rain,aligned,prototype_html_rule,False,test,2
+tenyears:1:0,tenyears,1,0,0,mastery,money,1,0,0,0,t_tenyears,p_tenyears,"Running something of my own, uncertain but mine","A steady job, a good salary, their own place, settled",values,prototype_html_rule,False,test,4
+unsaid:3:2,unsaid,3,2,0,none,none,0,0,0,1,t_unsaid,p_unsaid,"Nothing, really; they know what I think",That money is tighter than they think,information,prototype_html_rule,False,test,3
+compare:1:0,compare,1,0,0,none,none,0,0,0,0,t_compare,p_compare,"They laugh it off, but it comes up later","Defend my child, and mean it",information,prototype_html_rule,False,test,1
+story2:1:0,story2,1,0,0,none,none,0,0,0,0,t_story2,p_story2,"'We'll see', and the subject changes",Real questions; I'd want to understand it,information,prototype_html_rule,False,test,2
+compare:0:2,compare,0,2,0,none,none,0,0,0,0,t_compare,p_compare,"They defend me, and mean it",Quietly agree; the relative has a point,information,prototype_html_rule,False,test,1
+compare:1:3,compare,1,3,0,none,none,0,0,0,0,t_compare,p_compare,"They laugh it off, but it comes up later",Nobody compares; it's not that kind of family,information,prototype_html_rule,False,test,1
+story2:3:2,story2,3,2,0,none,none,0,0,0,0,t_story2,p_story2,"They say yes, but I can tell they're worried","The reasons it won't work, for their own good",information,prototype_html_rule,False,test,2
+worry:0:3,worry,0,3,0,none,none,0,0,0,0,t_worry,p_worry,Choosing wrong and being stuck with it,I don't think they worry about it yet,information,prototype_html_rule,False,test,0
+tenyears:0:1,tenyears,0,1,0,money,mastery,1,0,0,0,t_tenyears,p_tenyears,"A steady job, a good salary, my own place, weekends free","Running something of their own, uncertain but theirs",values,prototype_html_rule,False,test,4
+story2:0:3,story2,0,3,0,none,none,0,0,0,0,t_story2,p_story2,"Questions, but real ones; they want to understand","Support out loud, worry in private",information,prototype_html_rule,False,test,2
+story2:2:2,story2,2,2,1,none,none,0,0,0,0,t_story2,p_story2,A list of reasons it won't work,"The reasons it won't work, for their own good",aligned,prototype_html_rule,False,test,2
+table:1:3,table,1,3,0,none,none,0,0,0,0,t_table,p_table,"One person talks, the rest listen",Everyone busy with their own thing,information,prototype_html_rule,False,test,0
+parentview:0:3,parentview,0,3,0,none,none,0,0,0,0,t_parentview,p_childwants,Exactly what I want; we've talked and they listen,I genuinely don't know what they think I want,information,prototype_html_rule,False,test,0
+worry:1:3,worry,1,3,0,none,none,0,0,0,0,t_worry,p_worry,Disappointing my parents,I don't think they worry about it yet,information,prototype_html_rule,False,test,0
+risk:2:1,risk,2,1,0,none,none,0,0,1,0,t_risk,p_risk,Very little; it needs to work first time,"Some, if there is a fallback",constraint,prototype_html_rule,False,test,4
+table:1:0,table,1,0,0,none,none,0,0,0,0,t_table,p_table,"One person talks, the rest listen","Everyone in a circle, talk flows",information,prototype_html_rule,False,test,0
+unsaid:0:2,unsaid,0,2,0,none,none,0,0,0,1,t_unsaid,p_unsaid,That I don't want the career they assume I want,That money is tighter than they think,information,prototype_html_rule,False,test,3
+risk:2:2,risk,2,2,1,none,none,0,0,1,1,t_risk,p_risk,Very little; it needs to work first time,Very little; it needs to work first time,aligned,prototype_html_rule,False,test,4
+parentview:2:2,parentview,2,2,1,none,none,0,0,1,1,t_parentview,p_childwants,"Their own line of work, or whatever pays most",My own profession or one like it,aligned,prototype_html_rule,False,test,0
+parentview:3:1,parentview,3,1,0,none,none,0,0,0,0,t_parentview,p_childwants,"They'd say they don't know, and they'd be right",Something more demanding than I actually expect,information,prototype_html_rule,False,test,0
+whodecides:3:0,whodecides,3,0,0,none,none,0,0,0,0,t_whodecides,p_whodecides,"It will look like my choice, but it won't be","My child, with our backing",values,prototype_html_rule,False,test,1
