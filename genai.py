@@ -29,7 +29,7 @@ class DemoRAG:
         # Process-local ceiling (resets on restart). No automatic retry.
         self.max_calls=30
 
-    def ask(self,scenario_id,question_id,report,index):
+    def ask(self,scenario_id,question_id,report,index,history=(),market=()):
         if report['status'] not in ('provisional_shortlist','exploration_only'):
             return {'mode':'human_review','answer':report['opening'],'next_steps':[], 'sources':[], 'limitations':'No generative model call was made.'}
         question=QUESTIONS[question_id]
@@ -37,22 +37,33 @@ class DemoRAG:
         for c in report['candidates']:
             for e in index.search(question+' '+c['career']+' education admission eligibility route',career=c['career'],k=2)+c['route_evidence']:
                 docs[e['id']]={k:e[k] for k in ('id','title','text','url')}
+        for e in market:
+            docs[e['id']]=e
         # Only aggregate data and public evidence, never answers, names or user-entered text.
         context={'question':question,'status':report['status'],'candidates':[
             {k:c[k] for k in ('career','common_ground_score','estimated_cost_lakh_inr_prototype','estimated_years_prototype','cost_and_duration_status','bridge_action','verification_tasks')} for c in report['candidates']],
             'gap_summary':report['gap_actions'],'caregiver_discussion_required':report['parent_parent_discussion_required'],
             'limitations':report['limitations'],'evidence':list(docs.values())}
+        if history:
+            context['prior_questions']=[QUESTIONS[q] for q in history]
         def fallback(reason):
             return {'mode':'retrieval_only','answer':report['opening']+' '+reason,
                     'next_steps':[c['bridge_action'] for c in report['candidates'][:3]],'sources':list(docs.values()),
                     'limitations':'No live LLM response. '+ ' '.join(report['limitations'])}
         if not self.key: return fallback('Live AI is not configured.')
-        ck=(scenario_id,question_id)
+        ck=(scenario_id,question_id) if not history and not market else (scenario_id,question_id,tuple(history),bool(market))
         if not self.lock.acquire(blocking=False): return fallback('Another AI request is in progress; try again shortly.')
         try:
             if ck in self.cache: return {**self.cache[ck],'mode':'cached_live_llm'}
             if self.calls>=self.max_calls: return fallback('The demo AI request limit has been reached.')
             if time.monotonic()-self.last_call<2: return fallback('Please allow a moment between AI requests.')
+            if history:
+                previous=[]
+                for i,q in enumerate(history):
+                    k=(scenario_id,q,tuple(history[:i]),bool(market))
+                    old=self.cache.get(k) or self.cache.get((scenario_id,q))
+                    if old: previous.append({'question':QUESTIONS[q],'answer':old['answer']})
+                context['prior_ai_turns']=previous
             self.calls+=1; self.last_call=time.monotonic()
             payload={'model':self.model,'instructions':INSTRUCTIONS,'input':json.dumps(context,ensure_ascii=False),
                      'store':False,'max_output_tokens':850,'reasoning':{'effort':'low'},

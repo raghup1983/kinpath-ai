@@ -1,5 +1,5 @@
-"""Password-protected, fixture-only hosted capstone demo. Not a family intake service."""
-import os, secrets, base64
+"""Password-protected hosted simulation demo. Not a real family intake service."""
+import os, secrets, base64, json, hashlib
 from contextlib import asynccontextmanager
 from pathlib import Path
 from fastapi import FastAPI, Request, HTTPException
@@ -8,7 +8,9 @@ from fastapi.staticfiles import StaticFiles
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 from starlette.concurrency import run_in_threadpool
 from genai import DemoRAG, QUESTIONS
-from app import lifespan as engine_lifespan, assessment, scenarios, scenario, detailed_report
+from app import lifespan as engine_lifespan, assessment, scenarios, scenario, detailed_report, Family, ROLES
+from pydantic import ValidationError
+from market_intelligence import catalog, SOURCES
 
 ROOT=Path(__file__).resolve().parent
 @asynccontextmanager
@@ -22,7 +24,7 @@ async def lifespan(app):
     async with engine_lifespan(app):
         yield
 
-app=FastAPI(title='Kinpath — Hosted Fictional Demo',version='1.3.0-demo',lifespan=lifespan,docs_url=None,redoc_url=None,openapi_url=None)
+app=FastAPI(title='Kinpath — Hosted Fictional Demo',version='1.4.0-demo',lifespan=lifespan,docs_url=None,redoc_url=None,openapi_url=None)
 hosts=['localhost','127.0.0.1','testserver']
 for h in (os.environ.get('RENDER_EXTERNAL_HOSTNAME',''),os.environ.get('DEMO_HOST','')):
     if h: hosts.append(h)
@@ -49,7 +51,7 @@ def probe(request:Request):
 @app.get('/api/v1/health')
 def health(request:Request):
     e=request.app.state.engine
-    return {'status':'ready','model':e.metadata['selected_model'],'pathways':len(e.engine.paths),'mode':'hosted_fixture_demo'}
+    return {'status':'ready','model':e.metadata['selected_model'],'pathways':len(e.engine.paths),'mode':'hosted_fictional_simulation'}
 app.get('/api/v1/assessment')(assessment)
 app.get('/api/v1/scenarios')(scenarios)
 app.get('/api/v1/scenarios/{scenario_id}')(scenario)
@@ -81,6 +83,58 @@ async def ai_mediation(scenario_id:str,question_id:str,request:Request):
         report=detailed_report(engine,fixture)
         return request.app.state.rag.ask(scenario_id,question_id,report,engine.index)
     return await run_in_threadpool(generate)
+@app.get('/api/v1/career-intelligence')
+def career_intelligence():
+    return catalog()
+
+async def simulation_payload(request, mediation=False):
+    origin=request.headers.get('origin')
+    if origin and origin not in {f'https://{request.headers.get("host")}',f'http://{request.headers.get("host")}'}:
+        raise HTTPException(403,'Cross-origin request not supported')
+    if request.url.query or request.headers.get('content-type','').split(';')[0].strip().lower()!='application/json':
+        raise HTTPException(400,'Only structured fictional simulation submissions are accepted.')
+    raw=bytearray()
+    async for chunk in request.stream():
+        if len(raw)+len(chunk)>24000: raise HTTPException(413,'Request too large')
+        raw.extend(chunk)
+    try:
+        body=json.loads(raw)
+        expected={'fictional','family','question_id','history'} if mediation else {'fictional','family'}
+        if not isinstance(body,dict) or set(body)!=expected or body['fictional'] is not True: raise ValueError()
+        family=Family.model_validate(body['family'])
+        schema=assessment(request)
+        for r in ROLES:
+            v=getattr(family,r)
+            if v is None: continue
+            allowed={q['id']: {o['index'] for o in q['options']} for q in schema['questions'][r]}
+            if len({a.id for a in v.answers})!=len(v.answers) or any(a.id not in allowed or a.option_index not in allowed[a.id] for a in v.answers): raise ValueError()
+            if len(set(v.preferred_pathways))!=len(v.preferred_pathways) or not set(v.preferred_pathways)<=set(schema['pathways']): raise ValueError()
+            if r=='teen' and any(a.id.startswith('t_parentview__') and getattr(family,a.id.split('__')[1],None) is None for a in v.answers): raise ValueError()
+        clean=family.model_dump(exclude_none=True)
+        if mediation:
+            q=body['question_id']; history=body['history']
+            if not isinstance(q,str) or q not in QUESTIONS or not isinstance(history,list) or len(history)>3 or any(not isinstance(h,str) or h not in QUESTIONS for h in history): raise ValueError()
+            return clean,q,tuple(history)
+        return clean
+    except (ValueError,TypeError,KeyError,AttributeError,ValidationError):
+        raise HTTPException(422,'Use only fictional consent, known question IDs, option indices, predefined pathways and preset mediation questions.') from None
+
+@app.post('/api/v1/simulation-report')
+async def simulation_report(request:Request):
+    clean=await simulation_payload(request)
+    return await run_in_threadpool(detailed_report,request.app.state.engine,clean)
+
+@app.post('/api/v1/simulation-mediation')
+async def simulation_mediation(request:Request):
+    clean,q,history=await simulation_payload(request,True)
+    engine=request.app.state.engine
+    # Cache on aggregate report, not raw answers or user identifiers.
+    def generate():
+        report=detailed_report(engine,clean)
+        key='simulation:'+hashlib.sha256(json.dumps(report,sort_keys=True).encode()).hexdigest()
+        return request.app.state.rag.ask(key,q,report,engine.index,history,SOURCES)
+    return await run_in_threadpool(generate)
+
 @app.get('/')
 def home(): return FileResponse(ROOT/'cloud_web/index.html')
 app.mount('/static',StaticFiles(directory=ROOT/'cloud_web'),name='static')
